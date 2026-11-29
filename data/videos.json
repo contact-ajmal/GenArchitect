@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-28T15:37:19.887Z",
+  "generatedAt": "2026-11-29T15:38:33.634Z",
   "videos": [
+    {
+      "id": "438fSpJ-FjE",
+      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+      "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+      "channelName": "AI Engineer",
+      "publishedAt": "2026-11-29T14:00:07Z",
+      "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "duration": "26:37",
+      "thumbnail": "https://i.ytimg.com/vi/438fSpJ-FjE/mqdefault.jpg",
+      "topics": [
+        "guardrails",
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "community",
+      "relatedPatternIds": [
+        "guardrailed_secure_rag"
+      ]
+    },
     {
       "id": "e5wv0wi2hEQ",
       "title": "E&U Symposium 2026 - Scaling Bloom Energy's manufacturing intelligence on AWS Quick",
