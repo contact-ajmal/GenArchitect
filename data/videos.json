@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-11-29T15:38:33.634Z",
+  "generatedAt": "2026-11-30T19:22:46.056Z",
   "videos": [
+    {
+      "id": "OJ1MPxOIUko",
+      "title": "Give AI agents a secure work environment with Amazon WorkSpaces | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-29T22:54:32Z",
+      "url": "https://www.youtube.com/watch?v=OJ1MPxOIUko",
+      "duration": "1:33",
+      "thumbnail": "https://i.ytimg.com/vi/OJ1MPxOIUko/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "z4D7qg283rg",
+      "title": "Cloud work environments for people and agents with Amazon WorkSpaces | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-29T22:54:01Z",
+      "url": "https://www.youtube.com/watch?v=z4D7qg283rg",
+      "duration": "1:01",
+      "thumbnail": "https://i.ytimg.com/vi/z4D7qg283rg/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "BL-vx2z7vqE",
+      "title": "AWS Backup for on-premises and self-managed workloads | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-29T22:53:36Z",
+      "url": "https://www.youtube.com/watch?v=BL-vx2z7vqE",
+      "duration": "1:24",
+      "thumbnail": "https://i.ytimg.com/vi/BL-vx2z7vqE/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "JtLptIL3vM0",
+      "title": "How AI Agents Build a Business Plan: Visionary Lab Demo on AWS",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-29T17:08:00Z",
+      "url": "https://www.youtube.com/watch?v=JtLptIL3vM0",
+      "duration": "0:47",
+      "thumbnail": "https://i.ytimg.com/vi/JtLptIL3vM0/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "demo",
+      "trustTier": "official"
+    },
     {
       "id": "438fSpJ-FjE",
       "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
@@ -437,6 +497,21 @@
       "url": "https://www.youtube.com/watch?v=8B9cMyM3D-c",
       "duration": "2:04",
       "thumbnail": "https://i.ytimg.com/vi/8B9cMyM3D-c/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "sizdonfxBQI",
+      "title": "Resolutions: Close Cases Faster on Amazon Connect Customer | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-23T22:22:56Z",
+      "url": "https://www.youtube.com/watch?v=sizdonfxBQI",
+      "duration": "1:41",
+      "thumbnail": "https://i.ytimg.com/vi/sizdonfxBQI/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
@@ -3665,80 +3740,6 @@
       "url": "https://www.youtube.com/watch?v=QjsN0CNw7SE",
       "duration": "11:40",
       "thumbnail": "https://i.ytimg.com/vi/QjsN0CNw7SE/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "giJWdZ6Z64w",
-      "title": "Indeed's petabyte-scale data lake modernization with Amazon S3 Tables | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-23T15:19:53Z",
-      "url": "https://www.youtube.com/watch?v=giJWdZ6Z64w",
-      "duration": "2:49",
-      "thumbnail": "https://i.ytimg.com/vi/giJWdZ6Z64w/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "_gF8syYr4yM",
-      "title": "Retell: Reinventing Call Center Communications with Voice-First AI | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-23T15:15:13Z",
-      "url": "https://www.youtube.com/watch?v=_gF8syYr4yM",
-      "duration": "2:05",
-      "thumbnail": "https://i.ytimg.com/vi/_gF8syYr4yM/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "mact_YPv97U",
-      "title": "SmarterDX: Using AI to Help Hospitals Capture Revenue and Save Doctors Time | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-23T15:14:25Z",
-      "url": "https://www.youtube.com/watch?v=mact_YPv97U",
-      "duration": "2:25",
-      "thumbnail": "https://i.ytimg.com/vi/mact_YPv97U/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "l-yHRZkWe-w",
-      "title": "An Intro to AI Tokenomics",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-22T23:23:52Z",
-      "url": "https://www.youtube.com/watch?v=l-yHRZkWe-w",
-      "thumbnail": "https://i.ytimg.com/vi/l-yHRZkWe-w/mqdefault_live.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "intro",
-      "trustTier": "official"
-    },
-    {
-      "id": "oLLmYXP6pcc",
-      "title": "GameDay Rapid Rewind: Real Estate Adventure | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-22T22:40:14Z",
-      "url": "https://www.youtube.com/watch?v=oLLmYXP6pcc",
-      "duration": "15:38",
-      "thumbnail": "https://i.ytimg.com/vi/oLLmYXP6pcc/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
