@@ -1,6 +1,480 @@
 {
-  "generatedAt": "2026-11-30T19:22:46.056Z",
+  "generatedAt": "2026-12-02T02:46:58.355Z",
   "videos": [
+    {
+      "id": "Q4zmoZfJdEs",
+      "title": "AWS re:Invent 2026 - CEO Keynote with Matt Garman",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-02T02:41:23Z",
+      "url": "https://www.youtube.com/watch?v=Q4zmoZfJdEs",
+      "duration": "2:28:09",
+      "thumbnail": "https://i.ytimg.com/vi/Q4zmoZfJdEs/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "EvcQdDjC7-Y",
+      "title": "AWS re:Invent 2026 - Customer Keynote OpenAI",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-02T01:43:03Z",
+      "url": "https://www.youtube.com/watch?v=EvcQdDjC7-Y",
+      "duration": "8:23",
+      "thumbnail": "https://i.ytimg.com/vi/EvcQdDjC7-Y/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "dcG9cTJogsQ",
+      "title": "Cloud Report | LIVE from re:Invent 2026 Day 1",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-02T01:39:34Z",
+      "url": "https://www.youtube.com/watch?v=dcG9cTJogsQ",
+      "duration": "9:14:50",
+      "thumbnail": "https://i.ytimg.com/vi/dcG9cTJogsQ/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "QkODLP3nEUM",
+      "title": "AWS re:Invent 2026 - Customer Keynote Allianz",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-02T01:32:39Z",
+      "url": "https://www.youtube.com/watch?v=QkODLP3nEUM",
+      "duration": "9:10",
+      "thumbnail": "https://i.ytimg.com/vi/QkODLP3nEUM/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "qZGUoT_isms",
+      "title": "Strands Stash: A Stateful Workspace for Your Agents",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-02T01:30:29Z",
+      "url": "https://www.youtube.com/watch?v=qZGUoT_isms",
+      "duration": "7:45",
+      "thumbnail": "https://i.ytimg.com/vi/qZGUoT_isms/mqdefault.jpg",
+      "topics": [
+        "strands",
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official",
+      "relatedAtlasTopicIds": [
+        "agent-loop"
+      ]
+    },
+    {
+      "id": "rpyeZa4UGSI",
+      "title": "Strands Stash: Your Agent's Context as Files in One Folder",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-02T01:30:07Z",
+      "url": "https://www.youtube.com/watch?v=rpyeZa4UGSI",
+      "duration": "2:05",
+      "thumbnail": "https://i.ytimg.com/vi/rpyeZa4UGSI/mqdefault.jpg",
+      "topics": [
+        "strands",
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official",
+      "relatedAtlasTopicIds": [
+        "agent-loop"
+      ]
+    },
+    {
+      "id": "4G4IvycqB3g",
+      "title": "AWS re:Invent 2026 - Customer Keynote DoorDash",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-02T00:59:09Z",
+      "url": "https://www.youtube.com/watch?v=4G4IvycqB3g",
+      "duration": "8:45",
+      "thumbnail": "https://i.ytimg.com/vi/4G4IvycqB3g/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "k-Nb5y3y324",
+      "title": "Build a React game, from core logic to UI with Amazon Ergo",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T20:30:44Z",
+      "url": "https://www.youtube.com/watch?v=k-Nb5y3y324",
+      "duration": "0:27",
+      "thumbnail": "https://i.ytimg.com/vi/k-Nb5y3y324/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "demo",
+      "trustTier": "official"
+    },
+    {
+      "id": "4PK_H86JxQY",
+      "title": "Create an interactive gravity simulation with Amazon Ergo",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T20:27:36Z",
+      "url": "https://www.youtube.com/watch?v=4PK_H86JxQY",
+      "duration": "0:26",
+      "thumbnail": "https://i.ytimg.com/vi/4PK_H86JxQY/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "9LalJIkSiC4",
+      "title": "Watch Amazon Ergo implements a ray tracer in a single Python file",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T20:27:08Z",
+      "url": "https://www.youtube.com/watch?v=9LalJIkSiC4",
+      "duration": "0:33",
+      "thumbnail": "https://i.ytimg.com/vi/9LalJIkSiC4/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "y4364hkJLz4",
+      "title": "Amazon Athena, now powered by DuckDB",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T20:26:05Z",
+      "url": "https://www.youtube.com/watch?v=y4364hkJLz4",
+      "duration": "0:23",
+      "thumbnail": "https://i.ytimg.com/vi/y4364hkJLz4/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "nbVJU3Egxbc",
+      "title": "AWS Greenlight - Trust agents for your most complex tasks",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T20:24:18Z",
+      "url": "https://www.youtube.com/watch?v=nbVJU3Egxbc",
+      "duration": "1:29",
+      "thumbnail": "https://i.ytimg.com/vi/nbVJU3Egxbc/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "7UbvPIIraSA",
+      "title": "AWS Greenlight: Prove Your AI Agent's Rules Work Before It Goes Live",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-01T18:50:57Z",
+      "url": "https://www.youtube.com/watch?v=7UbvPIIraSA",
+      "duration": "8:33",
+      "thumbnail": "https://i.ytimg.com/vi/7UbvPIIraSA/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "R95V_AELFBQ",
+      "title": "Introducing Amazon Ergo: A Frontier Open Weight Model",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-01T18:50:40Z",
+      "url": "https://www.youtube.com/watch?v=R95V_AELFBQ",
+      "duration": "0:58",
+      "thumbnail": "https://i.ytimg.com/vi/R95V_AELFBQ/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "intro",
+      "trustTier": "official"
+    },
+    {
+      "id": "6-LdlFZfW9c",
+      "title": "Introducing Amazon Ergo: A Frontier Open Weight Model",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-01T18:50:23Z",
+      "url": "https://www.youtube.com/watch?v=6-LdlFZfW9c",
+      "duration": "3:58",
+      "thumbnail": "https://i.ytimg.com/vi/6-LdlFZfW9c/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "intro",
+      "trustTier": "official"
+    },
+    {
+      "id": "gx7plRDFPCM",
+      "title": "Cloud Report | LIVE from re:Invent 2026 Day 3",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T17:55:34Z",
+      "url": "https://www.youtube.com/watch?v=gx7plRDFPCM",
+      "thumbnail": "https://i.ytimg.com/vi/gx7plRDFPCM/mqdefault.jpg?v=6b0f0a18",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "9veA7yyX3q4",
+      "title": "Cloud Report | LIVE from re:Invent 2026 Day 2",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T17:54:18Z",
+      "url": "https://www.youtube.com/watch?v=9veA7yyX3q4",
+      "thumbnail": "https://i.ytimg.com/vi/9veA7yyX3q4/mqdefault.jpg?v=6b0f09cb",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "sl_TER_HIio",
+      "title": "Introducing Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T17:49:54Z",
+      "url": "https://www.youtube.com/watch?v=sl_TER_HIio",
+      "duration": "2:49",
+      "thumbnail": "https://i.ytimg.com/vi/sl_TER_HIio/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "intro",
+      "trustTier": "official"
+    },
+    {
+      "id": "KyLTb1H4Fwk",
+      "title": "Announcing AWS Trainium3SR: Purpose-built system for LLM inference decode",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T17:47:45Z",
+      "url": "https://www.youtube.com/watch?v=KyLTb1H4Fwk",
+      "duration": "0:27",
+      "thumbnail": "https://i.ytimg.com/vi/KyLTb1H4Fwk/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "Pj0-qars4wo",
+      "title": "re:Invent 2026 Developer Keynote in 75 Seconds",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-01T13:43:16Z",
+      "url": "https://www.youtube.com/watch?v=Pj0-qars4wo",
+      "duration": "1:17",
+      "thumbnail": "https://i.ytimg.com/vi/Pj0-qars4wo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "4AiKCcx825g",
+      "title": "AWS re:Invent 2026 - Developer Keynote",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-01T07:53:32Z",
+      "url": "https://www.youtube.com/watch?v=4AiKCcx825g",
+      "duration": "1:16:48",
+      "thumbnail": "https://i.ytimg.com/vi/4AiKCcx825g/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "k1bxGy-xezk",
+      "title": "A Rust AI Agent that Starts in 50ms on AWS Lambda",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-01T05:15:14Z",
+      "url": "https://www.youtube.com/watch?v=k1bxGy-xezk",
+      "duration": "1:24",
+      "thumbnail": "https://i.ytimg.com/vi/k1bxGy-xezk/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "hudsCzLIjo4",
+      "title": "Introducing Harness Optimization in Strands Evals 🐸",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-01T05:05:02Z",
+      "url": "https://www.youtube.com/watch?v=hudsCzLIjo4",
+      "duration": "1:32",
+      "thumbnail": "https://i.ytimg.com/vi/hudsCzLIjo4/mqdefault.jpg",
+      "topics": [
+        "strands"
+      ],
+      "level": "intro",
+      "trustTier": "official",
+      "relatedAtlasTopicIds": [
+        "agent-loop"
+      ]
+    },
+    {
+      "id": "u434jykIhDw",
+      "title": "Shipping on AWS Just Got a Lot Easier",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-01T03:41:40Z",
+      "url": "https://www.youtube.com/watch?v=u434jykIhDw",
+      "duration": "1:46",
+      "thumbnail": "https://i.ytimg.com/vi/u434jykIhDw/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "RAkEDBYq6gk",
+      "title": "Introduction to EBS multi-AZ volumes | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T03:16:17Z",
+      "url": "https://www.youtube.com/watch?v=RAkEDBYq6gk",
+      "duration": "1:07",
+      "thumbnail": "https://i.ytimg.com/vi/RAkEDBYq6gk/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "intro",
+      "trustTier": "official"
+    },
+    {
+      "id": "r4HupGq4rGo",
+      "title": "Introduction to EBS Adaptive Volumes | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-01T03:15:33Z",
+      "url": "https://www.youtube.com/watch?v=r4HupGq4rGo",
+      "duration": "1:00",
+      "thumbnail": "https://i.ytimg.com/vi/r4HupGq4rGo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "intro",
+      "trustTier": "official"
+    },
+    {
+      "id": "21BVC7VKge8",
+      "title": "Technical Innovations Keynote | AWS re:Invent 2026",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-30T22:06:04Z",
+      "url": "https://www.youtube.com/watch?v=21BVC7VKge8",
+      "thumbnail": "https://i.ytimg.com/vi/21BVC7VKge8/mqdefault.jpg?v=6b0df34e",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "6zeHoRbGvp8",
+      "title": "Partner Keynote | AWS re:Invent 2026",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-30T22:04:54Z",
+      "url": "https://www.youtube.com/watch?v=6zeHoRbGvp8",
+      "thumbnail": "https://i.ytimg.com/vi/6zeHoRbGvp8/mqdefault.jpg?v=6b0df308",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "ELLEbQ2o83M",
+      "title": "Data & AI Keynote | AWS re:Invent 2026",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-30T22:03:00Z",
+      "url": "https://www.youtube.com/watch?v=ELLEbQ2o83M",
+      "thumbnail": "https://i.ytimg.com/vi/ELLEbQ2o83M/mqdefault.jpg?v=6b0df296",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "CPFzXqnxIfk",
+      "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+      "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+      "channelName": "AI Engineer",
+      "publishedAt": "2026-11-30T20:00:08Z",
+      "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
+      "duration": "27:31",
+      "thumbnail": "https://i.ytimg.com/vi/CPFzXqnxIfk/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "community",
+      "relatedAtlasTopicIds": [
+        "mcp-tools"
+      ]
+    },
+    {
+      "id": "-RXS0C9nrKU",
+      "title": "Meet AWS Quick, the AI workspace built only for work",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-11-30T06:45:56Z",
+      "url": "https://www.youtube.com/watch?v=-RXS0C9nrKU",
+      "duration": "1:34",
+      "thumbnail": "https://i.ytimg.com/vi/-RXS0C9nrKU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "OJ1MPxOIUko",
       "title": "Give AI agents a secure work environment with Amazon WorkSpaces | Amazon Web Services",
@@ -3382,21 +3856,6 @@
       "trustTier": "official"
     },
     {
-      "id": "Kmellvolllk",
-      "title": "AWS: AI Answered — What does it take to run AI in production? | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-01T20:50:35Z",
-      "url": "https://www.youtube.com/watch?v=Kmellvolllk",
-      "duration": "37:33",
-      "thumbnail": "https://i.ytimg.com/vi/Kmellvolllk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
       "id": "xk_TKy5Epzg",
       "title": "Invite Your Teammate to Your AWS Project",
       "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
@@ -3405,36 +3864,6 @@
       "url": "https://www.youtube.com/watch?v=xk_TKy5Epzg",
       "duration": "3:50",
       "thumbnail": "https://i.ytimg.com/vi/xk_TKy5Epzg/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "9VxXZ4ZvKsU",
-      "title": "Why is my OpenSearch Service cluster in a red or yellow status?",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-01T18:00:30Z",
-      "url": "https://www.youtube.com/watch?v=9VxXZ4ZvKsU",
-      "duration": "4:54",
-      "thumbnail": "https://i.ytimg.com/vi/9VxXZ4ZvKsU/mqdefault.jpg",
-      "topics": [
-        "vector-search"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "BBcSHCUHjNk",
-      "title": "Cross partition data movement with AWS DataSync Enhanced mode | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T19:58:11Z",
-      "url": "https://www.youtube.com/watch?v=BBcSHCUHjNk",
-      "duration": "13:43",
-      "thumbnail": "https://i.ytimg.com/vi/BBcSHCUHjNk/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
@@ -3454,111 +3883,6 @@
         "genai-general"
       ],
       "level": "intro",
-      "trustTier": "official"
-    },
-    {
-      "id": "7OTfL7HgEI8",
-      "title": "How Rokt and ScaleOps Optimize on AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T13:51:53Z",
-      "url": "https://www.youtube.com/watch?v=7OTfL7HgEI8",
-      "duration": "1:31",
-      "thumbnail": "https://i.ytimg.com/vi/7OTfL7HgEI8/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "jzBFmT0LlVo",
-      "title": "How Major League Soccer and Expel Secure on AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T13:51:49Z",
-      "url": "https://www.youtube.com/watch?v=jzBFmT0LlVo",
-      "duration": "1:31",
-      "thumbnail": "https://i.ytimg.com/vi/jzBFmT0LlVo/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "ooaSQXedwwE",
-      "title": "How CloudZero Helps Customers Optimize Cloud Costs on AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T13:51:45Z",
-      "url": "https://www.youtube.com/watch?v=ooaSQXedwwE",
-      "duration": "1:13",
-      "thumbnail": "https://i.ytimg.com/vi/ooaSQXedwwE/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "Vhy1_5v6_Oc",
-      "title": "How Expel Delivers Managed Security on AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T13:51:41Z",
-      "url": "https://www.youtube.com/watch?v=Vhy1_5v6_Oc",
-      "duration": "1:24",
-      "thumbnail": "https://i.ytimg.com/vi/Vhy1_5v6_Oc/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "o-XCDysKLJQ",
-      "title": "How Octus and Terra Security Protect on AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T13:51:34Z",
-      "url": "https://www.youtube.com/watch?v=o-XCDysKLJQ",
-      "duration": "1:22",
-      "thumbnail": "https://i.ytimg.com/vi/o-XCDysKLJQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "WwQaa7BFvfM",
-      "title": "How A+E Global Media and Pulumi Build on AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T13:51:30Z",
-      "url": "https://www.youtube.com/watch?v=WwQaa7BFvfM",
-      "duration": "1:06",
-      "thumbnail": "https://i.ytimg.com/vi/WwQaa7BFvfM/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "demo",
-      "trustTier": "official"
-    },
-    {
-      "id": "kWUhuT-qnsM",
-      "title": "How ProsperOps Automates Cloud Savings on AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-30T13:51:26Z",
-      "url": "https://www.youtube.com/watch?v=kWUhuT-qnsM",
-      "duration": "1:17",
-      "thumbnail": "https://i.ytimg.com/vi/kWUhuT-qnsM/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
       "trustTier": "official"
     },
     {
@@ -3596,51 +3920,6 @@
       "trustTier": "official"
     },
     {
-      "id": "oB7hZhEI4_o",
-      "title": "How do I use a Lambda function to stop an Amazon RDS instance for longer than 7 days?",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-29T18:00:18Z",
-      "url": "https://www.youtube.com/watch?v=oB7hZhEI4_o",
-      "duration": "5:30",
-      "thumbnail": "https://i.ytimg.com/vi/oB7hZhEI4_o/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "9hdjiFQV2rU",
-      "title": "Cloud Report: Let's build a game with Kiro | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-29T14:35:08Z",
-      "url": "https://www.youtube.com/watch?v=9hdjiFQV2rU",
-      "duration": "7:15",
-      "thumbnail": "https://i.ytimg.com/vi/9hdjiFQV2rU/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "demo",
-      "trustTier": "official"
-    },
-    {
-      "id": "_85NDNoXMxs",
-      "title": "What to write in your Service Quotas request",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-28T16:30:18Z",
-      "url": "https://www.youtube.com/watch?v=_85NDNoXMxs",
-      "duration": "0:59",
-      "thumbnail": "https://i.ytimg.com/vi/_85NDNoXMxs/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
       "id": "chEu-rmqFJ0",
       "title": "AWS Cloud and AI Day Auckland 2026 | AWS Events",
       "channelId": "UCdoadna9HFHsxXWhafhNvKw",
@@ -3649,36 +3928,6 @@
       "url": "https://www.youtube.com/watch?v=chEu-rmqFJ0",
       "duration": "1:07:41",
       "thumbnail": "https://i.ytimg.com/vi/chEu-rmqFJ0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "HkEXhFNzAjs",
-      "title": "Blue Origin: Rockets, AI, and the psychology of trust | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-28T13:30:55Z",
-      "url": "https://www.youtube.com/watch?v=HkEXhFNzAjs",
-      "duration": "27:28",
-      "thumbnail": "https://i.ytimg.com/vi/HkEXhFNzAjs/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "uKYiBE1WVYg",
-      "title": "Future of modern retail operations with Apotea | Retail Insights with AWS",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-25T14:04:30Z",
-      "url": "https://www.youtube.com/watch?v=uKYiBE1WVYg",
-      "duration": "24:00",
-      "thumbnail": "https://i.ytimg.com/vi/uKYiBE1WVYg/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
@@ -3700,36 +3949,6 @@
       ],
       "level": "talk",
       "trustTier": "community"
-    },
-    {
-      "id": "QoXJbzYQ5oU",
-      "title": "How do I use templates to set up cross-account access in Amazon QuickSight?",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-24T18:00:03Z",
-      "url": "https://www.youtube.com/watch?v=QoXJbzYQ5oU",
-      "duration": "8:46",
-      "thumbnail": "https://i.ytimg.com/vi/QoXJbzYQ5oU/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "vjiXodwmt-A",
-      "title": "Centrica boosts NPS 89% with Amazon Connect Customer | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-09-23T19:12:17Z",
-      "url": "https://www.youtube.com/watch?v=vjiXodwmt-A",
-      "duration": "1:44",
-      "thumbnail": "https://i.ytimg.com/vi/vjiXodwmt-A/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
     },
     {
       "id": "QjsN0CNw7SE",
@@ -6408,21 +6627,6 @@
       "trustTier": "official"
     },
     {
-      "id": "9aJnZXbZysY",
-      "title": "AWS Japan Summit 2026 | AWS Events",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-06-04T17:21:25Z",
-      "url": "https://www.youtube.com/watch?v=9aJnZXbZysY",
-      "duration": "0:23",
-      "thumbnail": "https://i.ytimg.com/vi/9aJnZXbZysY/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
       "id": "wcUJWP6WpGM",
       "title": "SWE-rebench: Lessons from Evaluating Coding Agents — Ibragim Badertdinov, Nebius",
       "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
@@ -6437,36 +6641,6 @@
       ],
       "level": "talk",
       "trustTier": "community"
-    },
-    {
-      "id": "ZeAkeyDY4Os",
-      "title": "The AWS Pulse - EP11 - The AI Assistant for Work",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-06-04T11:37:44Z",
-      "url": "https://www.youtube.com/watch?v=ZeAkeyDY4Os",
-      "duration": "58:32",
-      "thumbnail": "https://i.ytimg.com/vi/ZeAkeyDY4Os/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "T1FqcsVE33Y",
-      "title": "Network Cost Forensics: Tracing Data Transfer Charges Using VPC Flow Logs and DNS Query Correlation",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-06-04T06:37:03Z",
-      "url": "https://www.youtube.com/watch?v=T1FqcsVE33Y",
-      "duration": "33:28",
-      "thumbnail": "https://i.ytimg.com/vi/T1FqcsVE33Y/mqdefault.jpg",
-      "topics": [
-        "observability"
-      ],
-      "level": "talk",
-      "trustTier": "official"
     },
     {
       "id": "hCMrEfPG2Yg",
@@ -6485,23 +6659,6 @@
       "relatedAtlasTopicIds": [
         "mcp-tools"
       ]
-    },
-    {
-      "id": "7_Z0wgr-mjI",
-      "title": "Building AI Agents that can transact with Amazon Bedrock AgentCore payments | AWS Show and Tell",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-06-03T11:41:17Z",
-      "url": "https://www.youtube.com/watch?v=7_Z0wgr-mjI",
-      "duration": "1:00:28",
-      "thumbnail": "https://i.ytimg.com/vi/7_Z0wgr-mjI/mqdefault.jpg",
-      "topics": [
-        "agentcore",
-        "bedrock",
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
     },
     {
       "id": "j1wfE0SOBbE",
@@ -7763,54 +7920,6 @@
       "trustTier": "official"
     },
     {
-      "id": "-xPRmr8yXV0",
-      "title": "💡 Top open source projects used by AWS experts 🧡",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-18T18:41:25Z",
-      "url": "https://www.youtube.com/watch?v=-xPRmr8yXV0",
-      "duration": "0:59",
-      "thumbnail": "https://i.ytimg.com/vi/-xPRmr8yXV0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "q-pzNAu9mb8",
-      "title": "How to Build an AI-Powered MCP Server with Heroku & Amazon Q Developer",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-16T07:02:56Z",
-      "url": "https://www.youtube.com/watch?v=q-pzNAu9mb8",
-      "duration": "16:32",
-      "thumbnail": "https://i.ytimg.com/vi/q-pzNAu9mb8/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "demo",
-      "trustTier": "official",
-      "relatedAtlasTopicIds": [
-        "mcp-tools"
-      ]
-    },
-    {
-      "id": "VFSMQOqQ9D8",
-      "title": "Build generative AI apps without writing a single line of code",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-13T18:42:23Z",
-      "url": "https://www.youtube.com/watch?v=VFSMQOqQ9D8",
-      "duration": "0:39",
-      "thumbnail": "https://i.ytimg.com/vi/VFSMQOqQ9D8/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "demo",
-      "trustTier": "official"
-    },
-    {
       "id": "KlM2M_u0v14",
       "title": "[Webinar] Enhancing multi-account activity monitoring with event-driven architectures",
       "channelId": "UC_vJsnqdpuEoRseFmlkHMkA",
@@ -7834,37 +7943,6 @@
       "url": "https://www.youtube.com/watch?v=e2mokcAzDCY",
       "duration": "11:43",
       "thumbnail": "https://i.ytimg.com/vi/e2mokcAzDCY/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "iLa0d8WF-ng",
-      "title": "Build Production-Ready AI Agents with TypeScript Effect & Amazon Bedrock (Complete Tutorial)",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-09T07:06:30Z",
-      "url": "https://www.youtube.com/watch?v=iLa0d8WF-ng",
-      "duration": "56:34",
-      "thumbnail": "https://i.ytimg.com/vi/iLa0d8WF-ng/mqdefault.jpg",
-      "topics": [
-        "bedrock",
-        "genai-general"
-      ],
-      "level": "demo",
-      "trustTier": "official"
-    },
-    {
-      "id": "4-ju3QQMzLE",
-      "title": "Imagine deploying your app to Kubernetes with just one click.",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-08T23:15:38Z",
-      "url": "https://www.youtube.com/watch?v=4-ju3QQMzLE",
-      "duration": "2:33",
-      "thumbnail": "https://i.ytimg.com/vi/4-ju3QQMzLE/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
@@ -7898,66 +7976,6 @@
       "url": "https://www.youtube.com/watch?v=QKaJAjJeQGA",
       "duration": "52:16",
       "thumbnail": "https://i.ytimg.com/vi/QKaJAjJeQGA/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "bgZmxOryUjg",
-      "title": "Why Game Development Breaks Every Rule",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-05T18:10:23Z",
-      "url": "https://www.youtube.com/watch?v=bgZmxOryUjg",
-      "duration": "0:44",
-      "thumbnail": "https://i.ytimg.com/vi/bgZmxOryUjg/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "9RTglcxR9QA",
-      "title": "From Developer to Game Creator: Getting Started in Game Development | The AWS Developers Podcast",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-05T16:00:18Z",
-      "url": "https://www.youtube.com/watch?v=9RTglcxR9QA",
-      "duration": "49:36",
-      "thumbnail": "https://i.ytimg.com/vi/9RTglcxR9QA/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "intro",
-      "trustTier": "official"
-    },
-    {
-      "id": "4PeQLlCI5sA",
-      "title": "Backend Developer's Guide to Frontend Deployment Using Amazon Q CLI",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-02T07:03:30Z",
-      "url": "https://www.youtube.com/watch?v=4PeQLlCI5sA",
-      "duration": "28:04",
-      "thumbnail": "https://i.ytimg.com/vi/4PeQLlCI5sA/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "IYt532UXBTE",
-      "title": "🚀 FREE AWS Program That Could Transform Your Cloud Career",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-08-29T17:31:40Z",
-      "url": "https://www.youtube.com/watch?v=IYt532UXBTE",
-      "duration": "1:11",
-      "thumbnail": "https://i.ytimg.com/vi/IYt532UXBTE/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
