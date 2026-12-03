@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-02T00:19:53.094Z",
+  "generatedAt": "2026-12-03T05:34:12.635Z",
   "updates": [
+    {
+      "id": "aws-helps-agents-do-more-with-your-data",
+      "title": "AWS helps agents do more with your data",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "publishedAt": "2026-12-02T16:31:02.000Z",
+      "sourceName": "AWS News Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "ai-factories-frontiermodels-on-premises",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
+    },
+    {
+      "id": "aws-ops-agent-adds-domain-expertise",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
+    },
     {
       "id": "aws-builds-for-more-ambitious-agents",
       "title": "AWS builds for more ambitious agents",
@@ -18,33 +42,9 @@
       "kind": "announcement"
     },
     {
-      "id": "agentcore-policy-3-p-guardrails",
-      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock",
-      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "claude-managed-agents-amazon-bedrock-preview",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "amazon-ergo-open-weight-foundation-model-amazon-bedrock",
-      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "id": "continuum-software-supply-chain-preview",
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
