@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:34:12.635Z",
+  "generatedAt": "2026-12-04T06:19:53.856Z",
   "updates": [
     {
       "id": "aws-helps-agents-do-more-with-your-data",
@@ -10,17 +10,17 @@
       "kind": "blog"
     },
     {
-      "id": "ai-factories-frontiermodels-on-premises",
-      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "id": "aws-ops-agent-adds-domain-expertise",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     },
     {
-      "id": "aws-ops-agent-adds-domain-expertise",
-      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "id": "ai-factories-frontiermodels-on-premises",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
@@ -42,9 +42,9 @@
       "kind": "announcement"
     },
     {
-      "id": "continuum-software-supply-chain-preview",
-      "title": "Introducing AWS Continuum for software supply chain (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "id": "agentcore-policy-3-p-guardrails",
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
