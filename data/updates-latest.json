@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-04T06:19:53.856Z",
+  "generatedAt": "2026-12-05T14:41:28.619Z",
   "updates": [
+    {
+      "id": "aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview",
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "publishedAt": "2026-12-04T18:03:27.000Z",
+      "sourceName": "AWS Security Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "publishedAt": "2026-12-04T15:47:36.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
     {
       "id": "aws-helps-agents-do-more-with-your-data",
       "title": "AWS helps agents do more with your data",
@@ -10,17 +26,17 @@
       "kind": "blog"
     },
     {
-      "id": "aws-ops-agent-adds-domain-expertise",
-      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "id": "ai-factories-frontiermodels-on-premises",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     },
     {
-      "id": "ai-factories-frontiermodels-on-premises",
-      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "id": "aws-ops-agent-adds-domain-expertise",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
@@ -32,22 +48,6 @@
       "publishedAt": "2026-12-01T17:52:24.000Z",
       "sourceName": "AWS News Blog",
       "kind": "blog"
-    },
-    {
-      "id": "agentcore-harness-amazon-ergo",
-      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "agentcore-policy-3-p-guardrails",
-      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
     }
   ]
 }
