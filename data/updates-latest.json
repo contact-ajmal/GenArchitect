@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-06T14:40:43.356Z",
+  "generatedAt": "2026-12-07T17:31:15.140Z",
   "updates": [
     {
-      "id": "amazon-bedrock-glm-5-4",
-      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-      "publishedAt": "2026-12-04T21:43:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview",
-      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
-      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
-      "publishedAt": "2026-12-04T18:03:27.000Z",
-      "sourceName": "AWS Security Blog",
+      "id": "introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedr",
+      "title": "Introducing Agent Tokenomics Framework: govern and optimize agentic AI costs on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-07T17:26:21.000Z",
+      "sourceName": "AWS Open Source Blog",
       "kind": "blog"
     },
     {
-      "id": "monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "publishedAt": "2026-12-04T15:47:36.000Z",
+      "id": "high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "publishedAt": "2026-12-07T17:08:31.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "aws-helps-agents-do-more-with-your-data",
-      "title": "AWS helps agents do more with your data",
-      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
-      "publishedAt": "2026-12-02T16:31:02.000Z",
-      "sourceName": "AWS News Blog",
+      "id": "introducing-splunk-secops-on-aws-agentic-secops-built-for-aws",
+      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+      "publishedAt": "2026-12-07T17:08:17.000Z",
+      "sourceName": "AWS Security Blog",
       "kind": "blog"
     },
     {
-      "id": "aws-ops-agent-adds-domain-expertise",
-      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
+      "id": "unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "publishedAt": "2026-12-07T16:54:18.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
     },
     {
-      "id": "ai-factories-frontiermodels-on-premises",
-      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
+      "id": "how-commonwealth-bank-of-australia-built-agentic-data-lineage",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "publishedAt": "2026-12-07T16:45:13.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "publishedAt": "2026-12-07T16:25:10.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
     }
   ]
 }
