@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-07T19:45:57.562Z",
+  "generatedAt": "2026-12-08T18:38:26.908Z",
   "videos": [
+    {
+      "id": "mCsCsnFgsSc",
+      "title": "A Year of AI: The Ideas Shaping What Comes Next | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-07T22:46:22Z",
+      "url": "https://www.youtube.com/watch?v=mCsCsnFgsSc",
+      "duration": "10:32",
+      "thumbnail": "https://i.ytimg.com/vi/mCsCsnFgsSc/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "P0zrYNksrDM",
       "title": "Title: AWS re:Invent 2026 — Customer and AWS Partner Keynote PixelWerks",
@@ -4046,21 +4061,6 @@
       ],
       "level": "talk",
       "trustTier": "community"
-    },
-    {
-      "id": "0M2VXqp1HkU",
-      "title": "Same Code, New Chip, Who Dis?",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-02T20:11:49Z",
-      "url": "https://www.youtube.com/watch?v=0M2VXqp1HkU",
-      "duration": "2:03:57",
-      "thumbnail": "https://i.ytimg.com/vi/0M2VXqp1HkU/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
     },
     {
       "id": "CfI2tJa9q-Q",
