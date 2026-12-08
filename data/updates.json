@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-07T17:31:15.140Z",
+  "generatedAt": "2026-12-08T17:09:39.400Z",
   "updates": [
+    {
+      "id": "introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpo",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "publishedAt": "2026-12-07T21:20:42.000Z",
+      "sourceId": "machine-learning",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog",
+      "topics": [
+        "observability",
+        "genai-general"
+      ],
+      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose…",
+      "author": "Harini Narayanan"
+    },
+    {
+      "id": "aws-quick-introduces-usage-datasets-organization-wide-observability",
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "publishedAt": "2026-12-07T19:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "observability"
+      ],
+      "excerpt": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares…"
+    },
+    {
+      "id": "aws-healthomics-run-parameters-by-reference",
+      "title": "AWS HealthOmics now supports up to 60K run parameters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+      "publishedAt": "2026-12-07T17:34:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large…"
+    },
+    {
+      "id": "aws-healthomics-runtime-nextflow-configuration",
+      "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+      "publishedAt": "2026-12-07T17:30:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With…"
+    },
     {
       "id": "introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedr",
       "title": "Introducing Agent Tokenomics Framework: govern and optimize agentic AI costs on Amazon Bedrock AgentCore",
@@ -46,6 +100,19 @@
       ],
       "excerpt": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon…",
       "author": "Ranjit Kalidasan"
+    },
+    {
+      "id": "aws-healthomics-custom-output-prefixes",
+      "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files…"
     },
     {
       "id": "unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
@@ -346,6 +413,47 @@
       "author": "Orkun Torun"
     },
     {
+      "id": "amazon-bedrock-new-console-runtime",
+      "title": "Introducing the new Amazon Bedrock console",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "publishedAt": "2026-12-07T15:43:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "bedrock",
+        "genai-general"
+      ],
+      "excerpt": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model…"
+    },
+    {
+      "id": "bedrock-web-search-runtime",
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "publishedAt": "2026-12-07T15:11:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "bedrock"
+      ],
+      "excerpt": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You…"
+    },
+    {
+      "id": "claude-sonnet-5-5-japan-cris",
+      "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "bedrock",
+        "genai-general"
+      ],
+      "excerpt": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference…"
+    },
+    {
       "id": "amazon-bedrock-glm-5-4",
       "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
@@ -401,6 +509,19 @@
       "author": "Dr. Matt Wood"
     },
     {
+      "id": "aws-ops-agent-adds-domain-expertise",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "well-architected"
+      ],
+      "excerpt": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements…"
+    },
+    {
       "id": "ai-factories-frontiermodels-on-premises",
       "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
@@ -413,19 +534,6 @@
         "genai-general"
       ],
       "excerpt": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI…"
-    },
-    {
-      "id": "aws-ops-agent-adds-domain-expertise",
-      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "well-architected"
-      ],
-      "excerpt": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements…"
     },
     {
       "id": "aws-builds-for-more-ambitious-agents",
@@ -459,22 +567,65 @@
       "excerpt": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set…"
     },
     {
-      "id": "continuum-software-supply-chain-preview",
-      "title": "Introducing AWS Continuum for software supply chain (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "id": "agentcore-policy-3-p-guardrails",
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
       "kind": "announcement",
       "topics": [
-        "genai-general"
+        "agentcore",
+        "bedrock",
+        "guardrails"
       ],
-      "excerpt": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with…"
+      "excerpt": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they…"
     },
     {
-      "id": "aws-agent-registry-fleet-view-governance",
-      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "id": "openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock",
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "bedrock"
+      ],
+      "excerpt": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense…"
+    },
+    {
+      "id": "claude-managed-agents-amazon-bedrock-preview",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "bedrock",
+        "genai-general"
+      ],
+      "excerpt": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for…"
+    },
+    {
+      "id": "amazon-ergo-open-weight-foundation-model-amazon-bedrock",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "bedrock",
+        "genai-general"
+      ],
+      "excerpt": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s…"
+    },
+    {
+      "id": "agentcore-agent-fleet-cost-visibility",
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -483,7 +634,7 @@
         "agentcore",
         "bedrock"
       ],
-      "excerpt": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery…"
+      "excerpt": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI…"
     },
     {
       "id": "agentcore-runtime-strands-box",
@@ -501,9 +652,9 @@
       "excerpt": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for…"
     },
     {
-      "id": "agentcore-agent-fleet-cost-visibility",
-      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+      "id": "aws-agent-registry-fleet-view-governance",
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -512,63 +663,20 @@
         "agentcore",
         "bedrock"
       ],
-      "excerpt": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI…"
+      "excerpt": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery…"
     },
     {
-      "id": "amazon-ergo-open-weight-foundation-model-amazon-bedrock",
-      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "id": "continuum-software-supply-chain-preview",
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
       "publishedAt": "2026-12-01T16:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
       "kind": "announcement",
       "topics": [
-        "bedrock",
         "genai-general"
       ],
-      "excerpt": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s…"
-    },
-    {
-      "id": "claude-managed-agents-amazon-bedrock-preview",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "bedrock",
-        "genai-general"
-      ],
-      "excerpt": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for…"
-    },
-    {
-      "id": "openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock",
-      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "bedrock"
-      ],
-      "excerpt": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense…"
-    },
-    {
-      "id": "agentcore-policy-3-p-guardrails",
-      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "agentcore",
-        "bedrock",
-        "guardrails"
-      ],
-      "excerpt": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they…"
+      "excerpt": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with…"
     },
     {
       "id": "ai-cost-governance",
@@ -610,9 +718,22 @@
       "excerpt": "AWS Quick can now consume agent context from AWS Context, enhancing agentic interactions in Quick with all of your enterprise knowledge. Most organizations use their own terms, phrases, and acronyms that are scattered…"
     },
     {
-      "id": "aws-context-is-now-generally-available",
-      "title": "AWS Context is now generally available",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "id": "cloudwatch-omni-agent-observability-v2",
+      "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "observability"
+      ],
+      "excerpt": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent…"
+    },
+    {
+      "id": "aws-iam-agent-workload-identity",
+      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
       "publishedAt": "2026-12-01T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -620,7 +741,33 @@
       "topics": [
         "bedrock"
       ],
-      "excerpt": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS…"
+      "excerpt": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or…"
+    },
+    {
+      "id": "amazon-ec2-p7-verarubin-rubin-available",
+      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA…"
+    },
+    {
+      "id": "aws-continuum-web-app-gated-preview",
+      "title": "Introducing AWS Continuum web app (Gated Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with…"
     },
     {
       "id": "amazon-bedrock-gateway-smart-routing-gated-preview",
@@ -637,35 +784,9 @@
       "excerpt": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart…"
     },
     {
-      "id": "aws-continuum-web-app-gated-preview",
-      "title": "Introducing AWS Continuum web app (Gated Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with…"
-    },
-    {
-      "id": "amazon-ec2-p7-verarubin-rubin-available",
-      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA…"
-    },
-    {
-      "id": "aws-iam-agent-workload-identity",
-      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+      "id": "aws-context-is-now-generally-available",
+      "title": "AWS Context is now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
       "publishedAt": "2026-12-01T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -673,20 +794,7 @@
       "topics": [
         "bedrock"
       ],
-      "excerpt": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or…"
-    },
-    {
-      "id": "cloudwatch-omni-agent-observability-v2",
-      "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "observability"
-      ],
-      "excerpt": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent…"
+      "excerpt": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS…"
     },
     {
       "id": "navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
@@ -796,17 +904,18 @@
       "excerpt": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives…"
     },
     {
-      "id": "amazon-connect-customer-acxd-terraform-provider",
-      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
+      "id": "aws-simplifies-tip-iam-analytics-and-storage",
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
       "publishedAt": "2026-11-29T18:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
       "kind": "announcement",
       "topics": [
+        "rag",
         "genai-general"
       ],
-      "excerpt": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer…"
+      "excerpt": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation…"
     },
     {
       "id": "amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents",
@@ -822,33 +931,31 @@
       "excerpt": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated…"
     },
     {
-      "id": "aws-simplifies-tip-iam-analytics-and-storage",
-      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+      "id": "amazon-connect-customer-acxd-terraform-provider",
+      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
       "publishedAt": "2026-11-29T18:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
       "kind": "announcement",
       "topics": [
-        "rag",
         "genai-general"
       ],
-      "excerpt": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation…"
+      "excerpt": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer…"
     },
     {
-      "id": "agentcore-payments-agentic-e-commerce",
-      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, PayPal and Amazon Pay",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+      "id": "bedrock-guardrails-stateful-guardrails-preview",
+      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
       "publishedAt": "2026-11-29T17:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
       "kind": "announcement",
       "topics": [
-        "agentcore",
         "bedrock",
-        "genai-general"
+        "guardrails"
       ],
-      "excerpt": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to…"
+      "excerpt": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant…"
     },
     {
       "id": "agentcore-connections-preview",
@@ -865,18 +972,19 @@
       "excerpt": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly…"
     },
     {
-      "id": "bedrock-guardrails-stateful-guardrails-preview",
-      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+      "id": "agentcore-payments-agentic-e-commerce",
+      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, PayPal and Amazon Pay",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
       "publishedAt": "2026-11-29T17:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
       "kind": "announcement",
       "topics": [
+        "agentcore",
         "bedrock",
-        "guardrails"
+        "genai-general"
       ],
-      "excerpt": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant…"
+      "excerpt": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to…"
     },
     {
       "id": "agentcore-runtime-x86-support",
@@ -907,22 +1015,9 @@
       "excerpt": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an…"
     },
     {
-      "id": "sagemaker-ai-asset-cataloging",
-      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
-      "publishedAt": "2026-11-29T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with…"
-    },
-    {
-      "id": "amazon-cloudwatch-observations-preview",
-      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+      "id": "amazon-cloudwatch-profiles-preview",
+      "title": "Amazon CloudWatch now supports profiles (preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -930,12 +1025,25 @@
       "topics": [
         "observability"
       ],
-      "excerpt": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate…"
+      "excerpt": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and…"
     },
     {
-      "id": "connect-simulate-synthetic-customers",
-      "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
+      "id": "multicloud-placement-advisor",
+      "title": "AWS announces the Multicloud Placement Advisor",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "bedrock"
+      ],
+      "excerpt": "AWS today announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs across their cloud…"
+    },
+    {
+      "id": "connect-predictive-intent-signals",
+      "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -943,46 +1051,7 @@
       "topics": [
         "genai-general"
       ],
-      "excerpt": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's…"
-    },
-    {
-      "id": "connect-customer-embed-guides-website",
-      "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/",
-      "publishedAt": "2026-11-29T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "vector-search"
-      ],
-      "excerpt": "Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides…"
-    },
-    {
-      "id": "connect-customer-ai-agent-workspace",
-      "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
-      "publishedAt": "2026-11-29T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center…"
-    },
-    {
-      "id": "sagemaker-unified-studio-system-tables",
-      "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
-      "publishedAt": "2026-11-29T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3…"
+      "excerpt": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to…"
     },
     {
       "id": "aws-expands-system-tables-20-services",
@@ -999,9 +1068,9 @@
       "excerpt": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning…"
     },
     {
-      "id": "connect-predictive-intent-signals",
-      "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
+      "id": "sagemaker-unified-studio-system-tables",
+      "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -1009,25 +1078,51 @@
       "topics": [
         "genai-general"
       ],
-      "excerpt": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to…"
+      "excerpt": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3…"
     },
     {
-      "id": "multicloud-placement-advisor",
-      "title": "AWS announces the Multicloud Placement Advisor",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+      "id": "connect-customer-ai-agent-workspace",
+      "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
       "kind": "announcement",
       "topics": [
-        "bedrock"
+        "genai-general"
       ],
-      "excerpt": "AWS today announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs across their cloud…"
+      "excerpt": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center…"
     },
     {
-      "id": "amazon-cloudwatch-profiles-preview",
-      "title": "Amazon CloudWatch now supports profiles (preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+      "id": "connect-customer-embed-guides-website",
+      "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "vector-search"
+      ],
+      "excerpt": "Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides…"
+    },
+    {
+      "id": "connect-simulate-synthetic-customers",
+      "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's…"
+    },
+    {
+      "id": "amazon-cloudwatch-observations-preview",
+      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -1035,7 +1130,20 @@
       "topics": [
         "observability"
       ],
-      "excerpt": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and…"
+      "excerpt": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate…"
+    },
+    {
+      "id": "sagemaker-ai-asset-cataloging",
+      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with…"
     },
     {
       "id": "fde-competency-services-partners",
@@ -1266,9 +1374,9 @@
       "excerpt": "Amazon Bedrock AgentCore runtime instances are now available in the AWS GovCloud (US-West) Region. Runtime instances run your agents on Amazon EC2 instances in your own account, while AgentCore handles provisioning…"
     },
     {
-      "id": "amazon-sagemaker-hyperpod-nccl-profiler",
-      "title": "Amazon SageMaker HyperPod now supports NCCL profiling for training jobs",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-nccl-profiler/",
+      "id": "aws-quick-ai-ready-existing-datasets",
+      "title": "AWS Quick brings AI-ready capabilities to your existing datasets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-ai-ready-existing-datasets/",
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -1276,72 +1384,7 @@
       "topics": [
         "genai-general"
       ],
-      "excerpt": "Amazon SageMaker HyperPod now supports NVIDIA Collective Communications Library (NCCL) profiling with the HyperPod NCCL Profiler, giving you visibility into communication performance across the nodes and GPUs in a…"
-    },
-    {
-      "id": "amazon-cloudfront-http2-origins",
-      "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins/",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon CloudFront now supports HTTP/2 connections to custom origins and VPC origins. HTTP/2 lets CloudFront send many requests over fewer connections to your origin. This means fewer connections and TLS handshakes for…"
-    },
-    {
-      "id": "aws-quick-snowflake-databricks-3lo-end-user-permissions",
-      "title": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions/",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "AWS Quick now supports three-legged OAuth (3LO) with end-user permissions for Snowflake and Databricks.&nbsp;When end users in AWS Quick consume Chat, interactive dashboards, or Apps, queries run using their own…"
-    },
-    {
-      "id": "amazon-sagemaker-hyperpod-patching-slurm-eks-inference",
-      "title": "Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference/",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon SageMaker HyperPod now automatically patches AMIs on Slurm clusters and introduces a new AMI patching strategy for Amazon EKS clusters that deploy inference workloads. SageMaker HyperPod is purpose-built…"
-    },
-    {
-      "id": "amazon-sagemaker-hyperpod-slurm-hung-jobs",
-      "title": "Amazon SageMaker HyperPod now detects and recovers hung training jobs on Slurm clusters",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-slurm-hung-jobs/",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon SageMaker HyperPod now supports hung job detection for Slurm-orchestrated clusters, which finds training jobs that have stopped making progress and returns them to the job queue. SageMaker HyperPod helps you…"
-    },
-    {
-      "id": "amazon-sagemaker-hyperpod-k8s-monitoring-agent",
-      "title": "Amazon SageMaker HyperPod now detects Kubernetes issues affecting training",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-k8s-monitoring-agent/",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon SageMaker HyperPod now detects Kubernetes issues that disrupt training, such as crash-looping device plugins or missing DaemonSets, on clusters orchestrated by Amazon EKS. SageMaker HyperPod is purpose-built…"
+      "excerpt": "Today, AWS Quick makes your legacy datasets AI ready through the new technology stack used by its improved visual data preparation experience. This stack powers Dataset Semantics, topics and semantic models, and Dataset…"
     },
     {
       "id": "amazon-sagemaker-hyperpod-training-validation",
@@ -1357,9 +1400,9 @@
       "excerpt": "Amazon SageMaker HyperPod clusters orchestrated by Amazon EKS now support MultiNodeTrainingValidation, a deep health check that validates nodes train correctly before your jobs run. SageMaker HyperPod is purpose-built…"
     },
     {
-      "id": "aws-quick-ai-ready-existing-datasets",
-      "title": "AWS Quick brings AI-ready capabilities to your existing datasets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-ai-ready-existing-datasets/",
+      "id": "amazon-sagemaker-hyperpod-k8s-monitoring-agent",
+      "title": "Amazon SageMaker HyperPod now detects Kubernetes issues affecting training",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-k8s-monitoring-agent/",
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -1367,7 +1410,72 @@
       "topics": [
         "genai-general"
       ],
-      "excerpt": "Today, AWS Quick makes your legacy datasets AI ready through the new technology stack used by its improved visual data preparation experience. This stack powers Dataset Semantics, topics and semantic models, and Dataset…"
+      "excerpt": "Amazon SageMaker HyperPod now detects Kubernetes issues that disrupt training, such as crash-looping device plugins or missing DaemonSets, on clusters orchestrated by Amazon EKS. SageMaker HyperPod is purpose-built…"
+    },
+    {
+      "id": "amazon-sagemaker-hyperpod-slurm-hung-jobs",
+      "title": "Amazon SageMaker HyperPod now detects and recovers hung training jobs on Slurm clusters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-slurm-hung-jobs/",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Amazon SageMaker HyperPod now supports hung job detection for Slurm-orchestrated clusters, which finds training jobs that have stopped making progress and returns them to the job queue. SageMaker HyperPod helps you…"
+    },
+    {
+      "id": "amazon-sagemaker-hyperpod-patching-slurm-eks-inference",
+      "title": "Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference/",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Amazon SageMaker HyperPod now automatically patches AMIs on Slurm clusters and introduces a new AMI patching strategy for Amazon EKS clusters that deploy inference workloads. SageMaker HyperPod is purpose-built…"
+    },
+    {
+      "id": "aws-quick-snowflake-databricks-3lo-end-user-permissions",
+      "title": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions/",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "AWS Quick now supports three-legged OAuth (3LO) with end-user permissions for Snowflake and Databricks.&nbsp;When end users in AWS Quick consume Chat, interactive dashboards, or Apps, queries run using their own…"
+    },
+    {
+      "id": "amazon-cloudfront-http2-origins",
+      "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins/",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Amazon CloudFront now supports HTTP/2 connections to custom origins and VPC origins. HTTP/2 lets CloudFront send many requests over fewer connections to your origin. This means fewer connections and TLS handshakes for…"
+    },
+    {
+      "id": "amazon-sagemaker-hyperpod-nccl-profiler",
+      "title": "Amazon SageMaker HyperPod now supports NCCL profiling for training jobs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-nccl-profiler/",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Amazon SageMaker HyperPod now supports NVIDIA Collective Communications Library (NCCL) profiling with the HyperPod NCCL Profiler, giving you visibility into communication performance across the nodes and GPUs in a…"
     },
     {
       "id": "protect-identity-data-with-point-in-time-recovery-in-amazon-cognito",
@@ -1384,9 +1492,9 @@
       "author": "Howie Li"
     },
     {
-      "id": "device-farm-device-connect",
-      "title": "AWS Device Farm launches Device Connect for local access to remote Android devices",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-device-connect/",
+      "id": "sagemaker-capacity-reservations",
+      "title": "Amazon SageMaker AI now supports viewing capacity reservations",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-capacity-reservations/",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -1394,7 +1502,33 @@
       "topics": [
         "genai-general"
       ],
-      "excerpt": "AWS Device Farm , a service for testing mobile and web apps, now offers Device Connect. With Device Connect, you and AI agents can use remote Android devices from your local machine in an IDE, terminal, or development…"
+      "excerpt": "Amazon SageMaker AI now lets you view SageMaker Capacity Reservations in the SageMaker console, AWS CLI, and AWS SDKs. Previously, customers had no self-service way to see their reserved capacity, including reservation…"
+    },
+    {
+      "id": "sagemaker-studio-hyperpod",
+      "title": "Amazon SageMaker Studio now supports training job submission and model deployment for SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-studio-hyperpod/",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "Amazon SageMaker Studio now provides a native developer experience for Amazon SageMaker HyperPod, enabling data scientists to submit distributed training jobs, deploy models, and monitor workloads through a visual…"
+    },
+    {
+      "id": "connect-ai-agents-fill-guides",
+      "title": "Amazon Connect Customer AI agents now fill in step-by-step guides",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-ai-agents-fill-guides/",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "sourceId": "whats-new",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement",
+      "topics": [
+        "genai-general"
+      ],
+      "excerpt": "AI agents in Amazon Connect Customer can now populate fields of a step-by-step guide for contact center agents during live customer interactions. With step-by-step guides, managers can design forms and other user…"
     },
     {
       "id": "sagemaker-hyperpod-console-eks",
@@ -1412,9 +1546,9 @@
       "excerpt": "Amazon SageMaker HyperPod now offers a redesigned AWS Management Console experience for creating clusters orchestrated by Amazon EKS. A guided workflow helps ML infrastructure administrators and platform teams set up…"
     },
     {
-      "id": "connect-ai-agents-fill-guides",
-      "title": "Amazon Connect Customer AI agents now fill in step-by-step guides",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-ai-agents-fill-guides/",
+      "id": "device-farm-device-connect",
+      "title": "AWS Device Farm launches Device Connect for local access to remote Android devices",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-device-connect/",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "sourceId": "whats-new",
       "sourceName": "What's New with AWS",
@@ -1422,33 +1556,7 @@
       "topics": [
         "genai-general"
       ],
-      "excerpt": "AI agents in Amazon Connect Customer can now populate fields of a step-by-step guide for contact center agents during live customer interactions. With step-by-step guides, managers can design forms and other user…"
-    },
-    {
-      "id": "sagemaker-studio-hyperpod",
-      "title": "Amazon SageMaker Studio now supports training job submission and model deployment for SageMaker HyperPod clusters",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-studio-hyperpod/",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon SageMaker Studio now provides a native developer experience for Amazon SageMaker HyperPod, enabling data scientists to submit distributed training jobs, deploy models, and monitor workloads through a visual…"
-    },
-    {
-      "id": "sagemaker-capacity-reservations",
-      "title": "Amazon SageMaker AI now supports viewing capacity reservations",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-capacity-reservations/",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon SageMaker AI now lets you view SageMaker Capacity Reservations in the SageMaker console, AWS CLI, and AWS SDKs. Previously, customers had no self-service way to see their reserved capacity, including reservation…"
+      "excerpt": "AWS Device Farm , a service for testing mobile and web apps, now offers Device Connect. With Device Connect, you and AI agents can use remote Android devices from your local machine in an IDE, terminal, or development…"
     },
     {
       "id": "meta-ads-is-now-available-in-aws-quick",
@@ -1589,58 +1697,6 @@
       "author": "Dmitry Soldatkin"
     },
     {
-      "id": "aws-quick-japanese-german-chinese-vietnamese",
-      "title": "AWS Quick now supports Japanese, German, Vietnamese, and Chinese",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-japanese-german-chinese-vietnamese/",
-      "publishedAt": "2026-11-20T22:11:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Today, AWS announces that AWS Quick, the AI workspace for business users, now supports Japanese, German, Vietnamese, and Chinese (Simplified and Traditional). AWS Quick now displays its interface in these languages and…"
-    },
-    {
-      "id": "cognito-mrr-opt-in-regions",
-      "title": "Amazon Cognito extends multi-Region replication to additional AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-mrr-opt-in-regions/",
-      "publishedAt": "2026-11-20T22:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon Cognito multi-Region replication (MRR) now supports additional AWS Regions, extending the resilience benefits of MRR to more workloads. Amazon Cognito helps you implement secure sign-in and access control for…"
-    },
-    {
-      "id": "demand-center-partner-central",
-      "title": "Demand Center now available in AWS Partner Central",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/demand-center-partner-central/",
-      "publishedAt": "2026-11-20T21:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "AWS Partners can now plan, launch, fund, and measure demand generation campaigns in one AI-powered experience. Demand Center in AWS Partner Central succeeds Marketing Central and brings together Marketing Central and…"
-    },
-    {
-      "id": "aws-quick-group-assignments-custom-permissions-limit-profiles",
-      "title": "AWS Quick now supports group assignments for custom permissions and limit profiles",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-group-assignments-custom-permissions-limit-profiles/",
-      "publishedAt": "2026-11-20T20:42:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "AWS Quick now supports assignments for custom permissions and limit profiles to groups from your enterprise identity provider (IdP).&nbsp;Administrators can now apply feature restrictions and per-user resource limits to…"
-    },
-    {
       "id": "how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai",
       "title": "How Standard Bank Group automates AI risk assessment for generative AI",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
@@ -1656,19 +1712,6 @@
       "author": "Tala Qraitem"
     },
     {
-      "id": "aws-quick-enterprise-guardrails-preview",
-      "title": "AWS Quick introduces enterprise guardrails (preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-enterprise-guardrails-preview/",
-      "publishedAt": "2026-11-20T20:30:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "guardrails"
-      ],
-      "excerpt": "AWS Quick now includes enterprise guardrails, giving administrators configurable content safety and sensitive-information controls for user prompts. Administrators can apply guardrail policies to individual users or…"
-    },
-    {
       "id": "announcing-amazon-textract-insights-verifiable-generative-ai-for-documents",
       "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
       "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
@@ -1681,32 +1724,6 @@
       ],
       "excerpt": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive…",
       "author": "Keith Mascarenhas"
-    },
-    {
-      "id": "dynamodb-vector-filters",
-      "title": "Amazon DynamoDB vector search now supports new inline filter operators",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/dynamodb-vector-filters/",
-      "publishedAt": "2026-11-20T20:00:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "vector-search"
-      ],
-      "excerpt": "Amazon DynamoDB vector search inline filters now support range comparisons, value lists, and logical operators in addition to the equality operator, so you can narrow a vector search to exactly the items you want. You…"
-    },
-    {
-      "id": "sagemaker-jumpstart-model-leaderboard",
-      "title": "Amazon SageMaker JumpStart now offers a model leaderboard to compare models on quality, speed, and cost",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/1/sagemaker-jumpstart-model-leaderboard/",
-      "publishedAt": "2026-11-20T19:27:00.000Z",
-      "sourceId": "whats-new",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement",
-      "topics": [
-        "genai-general"
-      ],
-      "excerpt": "Amazon SageMaker JumpStart now offers a model leaderboard in Amazon SageMaker Studio. You can use it to compare foundation models side by side on throughput, latency, and cost, and then deploy or customize the model…"
     },
     {
       "id": "introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-i",
@@ -2650,21 +2667,6 @@
       ],
       "excerpt": "Amazon Bedrock Managed Knowledge Base now supports tabular search, so agentic retrieval can answer questions over CSV, XLSX, and XLS files. It looks up values and runs calculations across every relevant row, then…",
       "author": "Josh DeMuth"
-    },
-    {
-      "id": "best-practices-for-writing-denied-topics-in-amazon-bedrock-guardrails",
-      "title": "Best practices for writing Denied Topics in Amazon Bedrock Guardrails",
-      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-writing-denied-topics-in-amazon-bedrock-guardrails/",
-      "publishedAt": "2026-11-16T15:48:01.000Z",
-      "sourceId": "machine-learning",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog",
-      "topics": [
-        "bedrock",
-        "guardrails"
-      ],
-      "excerpt": "With Denied Topics in Amazon Bedrock Guardrails, you block a content category by describing it in plain language, and the guardrail matches by meaning rather than keyword, which can block more than you intend. This post…",
-      "author": "Jian Zhang"
     },
     {
       "id": "amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-",

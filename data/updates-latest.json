@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-07T17:31:15.140Z",
+  "generatedAt": "2026-12-08T17:09:39.400Z",
   "updates": [
+    {
+      "id": "introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpo",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "publishedAt": "2026-12-07T21:20:42.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "aws-quick-introduces-usage-datasets-organization-wide-observability",
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "publishedAt": "2026-12-07T19:00:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
+    },
+    {
+      "id": "aws-healthomics-run-parameters-by-reference",
+      "title": "AWS HealthOmics now supports up to 60K run parameters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+      "publishedAt": "2026-12-07T17:34:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
+    },
+    {
+      "id": "aws-healthomics-runtime-nextflow-configuration",
+      "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+      "publishedAt": "2026-12-07T17:30:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
+    },
     {
       "id": "introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedr",
       "title": "Introducing Agent Tokenomics Framework: govern and optimize agentic AI costs on Amazon Bedrock AgentCore",
@@ -14,38 +46,6 @@
       "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
       "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
       "publishedAt": "2026-12-07T17:08:31.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "introducing-splunk-secops-on-aws-agentic-secops-built-for-aws",
-      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
-      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
-      "publishedAt": "2026-12-07T17:08:17.000Z",
-      "sourceName": "AWS Security Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
-      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
-      "publishedAt": "2026-12-07T16:54:18.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "how-commonwealth-bank-of-australia-built-agentic-data-lineage",
-      "title": "How Commonwealth Bank of Australia built agentic data lineage",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-      "publishedAt": "2026-12-07T16:45:13.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
-      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-      "publishedAt": "2026-12-07T16:25:10.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     }
