@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-08T17:09:39.400Z",
+  "generatedAt": "2026-12-09T19:25:11.694Z",
   "updates": [
     {
-      "id": "introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpo",
-      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
-      "publishedAt": "2026-12-07T21:20:42.000Z",
+      "id": "guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk",
+      "title": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
+      "url": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/",
+      "publishedAt": "2026-12-09T18:50:31.000Z",
+      "sourceName": "AWS DevOps & Developer Productivity Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "publishedAt": "2026-12-09T17:59:42.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "aws-quick-introduces-usage-datasets-organization-wide-observability",
-      "title": "AWS Quick introduces usage datasets for organization-wide observability",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
-      "publishedAt": "2026-12-07T19:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "aws-healthomics-run-parameters-by-reference",
-      "title": "AWS HealthOmics now supports up to 60K run parameters",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
-      "publishedAt": "2026-12-07T17:34:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "aws-healthomics-runtime-nextflow-configuration",
-      "title": "AWS HealthOmics now supports runtime Nextflow configuration",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
-      "publishedAt": "2026-12-07T17:30:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedr",
-      "title": "Introducing Agent Tokenomics Framework: govern and optimize agentic AI costs on Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-07T17:26:21.000Z",
-      "sourceName": "AWS Open Source Blog",
+      "id": "agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "publishedAt": "2026-12-09T17:59:36.000Z",
+      "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-",
-      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
-      "publishedAt": "2026-12-07T17:08:31.000Z",
+      "id": "odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "publishedAt": "2026-12-08T21:36:23.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "publishedAt": "2026-12-08T21:31:51.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "how-centralsquare-builds-and-tests-software-with-ai-driven-development",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "publishedAt": "2026-12-08T19:52:51.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     }
