@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-08T18:38:26.908Z",
+  "generatedAt": "2026-12-09T21:11:05.500Z",
   "videos": [
+    {
+      "id": "LSXqbrFeH7E",
+      "title": "How do I use Account Resolution Center when my AWS account is restricted?",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-09T02:30:36Z",
+      "url": "https://www.youtube.com/watch?v=LSXqbrFeH7E",
+      "duration": "2:00",
+      "thumbnail": "https://i.ytimg.com/vi/LSXqbrFeH7E/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "3i5jiQHALH4",
+      "title": "AWS Amplify Tutorial: Build and Deploy a Full Stack App",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-08T21:48:09Z",
+      "url": "https://www.youtube.com/watch?v=3i5jiQHALH4",
+      "duration": "8:20",
+      "thumbnail": "https://i.ytimg.com/vi/3i5jiQHALH4/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "demo",
+      "trustTier": "official"
+    },
+    {
+      "id": "wEzM2lfJE40",
+      "title": "How can I be notified when my ACM imported certificates are near expiration?",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-08T19:00:12Z",
+      "url": "https://www.youtube.com/watch?v=wEzM2lfJE40",
+      "duration": "6:39",
+      "thumbnail": "https://i.ytimg.com/vi/wEzM2lfJE40/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "mCsCsnFgsSc",
       "title": "A Year of AI: The Ideas Shaping What Comes Next | Amazon Web Services",
@@ -3985,21 +4030,6 @@
       "trustTier": "official"
     },
     {
-      "id": "Gl-LRKvLZvQ",
-      "title": "How to add a recovery email to your AWS Builder ID",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-06T16:15:08Z",
-      "url": "https://www.youtube.com/watch?v=Gl-LRKvLZvQ",
-      "duration": "0:50",
-      "thumbnail": "https://i.ytimg.com/vi/Gl-LRKvLZvQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "demo",
-      "trustTier": "official"
-    },
-    {
       "id": "35VJ67zoyeY",
       "title": "AWS Summit Milan 2026 | AWS Events",
       "channelId": "UCdoadna9HFHsxXWhafhNvKw",
@@ -4031,20 +4061,6 @@
       "relatedAtlasTopicIds": [
         "observability-trace"
       ]
-    },
-    {
-      "id": "4wcNbPJTo8k",
-      "title": "Can agents run research and robots?",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-05T21:49:57Z",
-      "url": "https://www.youtube.com/watch?v=4wcNbPJTo8k",
-      "thumbnail": "https://i.ytimg.com/vi/4wcNbPJTo8k/mqdefault_live.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
     },
     {
       "id": "T3SS931wU0I",
@@ -7880,21 +7896,6 @@
       "url": "https://www.youtube.com/watch?v=Fut7PJuHM28",
       "duration": "0:57",
       "thumbnail": "https://i.ytimg.com/vi/Fut7PJuHM28/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "77WyGYgqkOk",
-      "title": "5 Ways Amazon Q Transforms Your QuickSight Dashboards",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-09-30T01:26:22Z",
-      "url": "https://www.youtube.com/watch?v=77WyGYgqkOk",
-      "duration": "1:25",
-      "thumbnail": "https://i.ytimg.com/vi/77WyGYgqkOk/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
