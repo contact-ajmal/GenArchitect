@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:23:07.703Z",
+  "generatedAt": "2026-12-12T21:01:23.343Z",
   "updates": [
     {
       "id": "performant-low-cost-trillion-vector-search-on-amazon-opensearch-service",
@@ -8,6 +8,14 @@
       "publishedAt": "2026-12-11T20:51:21.000Z",
       "sourceName": "AWS Big Data Blog",
       "kind": "blog"
+    },
+    {
+      "id": "openai-gpt-6-3-astra-on-amazon-bedrock",
+      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+      "publishedAt": "2026-12-11T18:54:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
     },
     {
       "id": "introducing-claude-managed-agents-for-amazon-bedrock-preview",
@@ -39,14 +47,6 @@
       "url": "https://aws.amazon.com/blogs/hpc/part-2-optimizing-fsx-for-lustre-for-large-scale-llm-training/",
       "publishedAt": "2026-12-10T20:56:02.000Z",
       "sourceName": "AWS HPC Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
-      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-      "publishedAt": "2026-12-10T20:12:17.000Z",
-      "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     }
   ]
