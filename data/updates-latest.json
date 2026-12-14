@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-13T20:20:09.597Z",
+  "generatedAt": "2026-12-14T23:23:54.440Z",
   "updates": [
     {
-      "id": "performant-low-cost-trillion-vector-search-on-amazon-opensearch-service",
-      "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
-      "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
-      "publishedAt": "2026-12-11T20:51:21.000Z",
-      "sourceName": "AWS Big Data Blog",
+      "id": "extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp",
+      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+      "publishedAt": "2026-12-14T20:05:50.000Z",
+      "sourceName": "AWS Security Blog",
       "kind": "blog"
     },
     {
-      "id": "openai-gpt-6-3-astra-on-amazon-bedrock",
-      "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-      "publishedAt": "2026-12-11T18:54:00.000Z",
+      "id": "from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "publishedAt": "2026-12-14T20:02:11.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "publishedAt": "2026-12-14T18:44:07.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "aws-network-firewall-agentic-offensive-frameworks",
+      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     },
     {
-      "id": "introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "publishedAt": "2026-12-11T16:12:47.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
+      "id": "quick-edit-analysis",
+      "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
     },
     {
-      "id": "how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
-      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-10T22:29:27.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-      "publishedAt": "2026-12-10T21:29:28.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "part-2-optimizing-fsx-for-lustre-for-large-scale-llm-training",
-      "title": "Part 2: Optimizing FSx for Lustre for Large-Scale LLM Training",
-      "url": "https://aws.amazon.com/blogs/hpc/part-2-optimizing-fsx-for-lustre-for-large-scale-llm-training/",
-      "publishedAt": "2026-12-10T20:56:02.000Z",
-      "sourceName": "AWS HPC Blog",
-      "kind": "blog"
+      "id": "bedrock-claude-55-uk-london",
+      "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
     }
   ]
 }
