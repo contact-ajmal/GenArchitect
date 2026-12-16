@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-14T23:23:54.440Z",
+  "generatedAt": "2026-12-16T01:31:36.374Z",
   "updates": [
     {
-      "id": "extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp",
-      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
-      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
-      "publishedAt": "2026-12-14T20:05:50.000Z",
-      "sourceName": "AWS Security Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
-      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
-      "publishedAt": "2026-12-14T20:02:11.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore",
-      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-      "publishedAt": "2026-12-14T18:44:07.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "aws-network-firewall-agentic-offensive-frameworks",
-      "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "id": "aws-healthomics-s3-requester-pays",
+      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+      "publishedAt": "2026-12-15T22:56:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     },
     {
-      "id": "quick-edit-analysis",
-      "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
+      "id": "agentic-observability-with-amazon-opensearch-service-optimized-engine",
+      "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
+      "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
+      "publishedAt": "2026-12-15T21:39:42.000Z",
+      "sourceName": "AWS Big Data Blog",
+      "kind": "blog"
     },
     {
-      "id": "bedrock-claude-55-uk-london",
-      "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "id": "how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "publishedAt": "2026-12-15T20:43:18.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agent",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "publishedAt": "2026-12-15T19:38:01.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker",
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "publishedAt": "2026-12-15T19:22:56.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "amazon-connect-customer-automated-evaluations-new-aws-regions",
+      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     }
