@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-16T02:24:31.314Z",
+  "generatedAt": "2026-12-16T17:19:34.383Z",
   "videos": [
+    {
+      "id": "Kc8SqI9Xk50",
+      "title": "Japan Wrap-up Session",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T05:54:56Z",
+      "url": "https://www.youtube.com/watch?v=Kc8SqI9Xk50",
+      "duration": "2:16:27",
+      "thumbnail": "https://i.ytimg.com/vi/Kc8SqI9Xk50/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "P6Q9JgU6w7M",
       "title": "How do I monitor transit gateway route tables to verify route propagation and configuration changes?",
@@ -2472,21 +2487,6 @@
       "url": "https://www.youtube.com/watch?v=1aoGGoqOEWA",
       "duration": "18:57",
       "thumbnail": "https://i.ytimg.com/vi/1aoGGoqOEWA/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "asUhOJQ_DzE",
-      "title": "The Agentic MSP: How AI Compounds Customer Outcomes at Every Layer",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:38:13Z",
-      "url": "https://www.youtube.com/watch?v=asUhOJQ_DzE",
-      "duration": "23:12",
-      "thumbnail": "https://i.ytimg.com/vi/asUhOJQ_DzE/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
