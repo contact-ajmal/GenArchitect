@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-16T16:18:09.144Z",
+  "generatedAt": "2026-12-17T11:54:23.616Z",
   "updates": [
+    {
+      "id": "accelerating-pqc-migration-on-aws",
+      "title": "Accelerating PQC migration on AWS",
+      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+      "publishedAt": "2026-12-17T01:58:49.000Z",
+      "sourceName": "AWS Security Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "publishedAt": "2026-12-16T20:36:31.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "publishedAt": "2026-12-16T19:53:32.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "amazon-connect-customer-agentic-cx-oauth",
+      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+      "publishedAt": "2026-12-16T17:13:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
+    },
+    {
+      "id": "trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "publishedAt": "2026-12-16T16:43:51.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
     {
       "id": "aws-healthomics-s3-requester-pays",
       "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
       "publishedAt": "2026-12-15T22:56:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "agentic-observability-with-amazon-opensearch-service-optimized-engine",
-      "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
-      "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
-      "publishedAt": "2026-12-15T21:39:42.000Z",
-      "sourceName": "AWS Big Data Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "publishedAt": "2026-12-15T20:43:18.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agent",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "publishedAt": "2026-12-15T19:38:01.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker",
-      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-      "publishedAt": "2026-12-15T19:22:56.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "amazon-connect-customer-automated-evaluations-new-aws-regions",
-      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     }
