@@ -1,6 +1,846 @@
 {
-  "generatedAt": "2026-12-16T17:19:34.383Z",
+  "generatedAt": "2026-12-17T13:16:22.145Z",
   "videos": [
+    {
+      "id": "gEGvxZcwmZ4",
+      "title": "The history of servers, the cloud, and what’s next",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-17T08:30:30Z",
+      "url": "https://www.youtube.com/watch?v=gEGvxZcwmZ4",
+      "duration": "58:51",
+      "thumbnail": "https://i.ytimg.com/vi/gEGvxZcwmZ4/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "1yuWfJYXQdE",
+      "title": "AI Models Take An Eye Exam. One FAILS.",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-17T08:08:33Z",
+      "url": "https://www.youtube.com/watch?v=1yuWfJYXQdE",
+      "duration": "1:00:56",
+      "thumbnail": "https://i.ytimg.com/vi/1yuWfJYXQdE/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "k_tkPeENMyQ",
+      "title": "We rode a robot horse in China | Retail Insights with AWS | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T22:34:28Z",
+      "url": "https://www.youtube.com/watch?v=k_tkPeENMyQ",
+      "duration": "2:17",
+      "thumbnail": "https://i.ytimg.com/vi/k_tkPeENMyQ/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "iODPwtHep5U",
+      "title": "The Iconic's Gayle Burchell on China Tour | Retail Insights with AWS | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T22:34:25Z",
+      "url": "https://www.youtube.com/watch?v=iODPwtHep5U",
+      "duration": "0:55",
+      "thumbnail": "https://i.ytimg.com/vi/iODPwtHep5U/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "UMZCTSkZuVo",
+      "title": "What retail can learn from China | Retail Insights with AWS | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T22:34:21Z",
+      "url": "https://www.youtube.com/watch?v=UMZCTSkZuVo",
+      "duration": "1:00",
+      "thumbnail": "https://i.ytimg.com/vi/UMZCTSkZuVo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "m8o_p6KbU2s",
+      "title": "AI made this video in 15 minutes | Retail Insights with AWS | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T22:34:15Z",
+      "url": "https://www.youtube.com/watch?v=m8o_p6KbU2s",
+      "duration": "1:38",
+      "thumbnail": "https://i.ytimg.com/vi/m8o_p6KbU2s/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "UeLrC_g9bJM",
+      "title": "What retail can learn from China with The Iconic | Retail Insights with AWS | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T22:25:23Z",
+      "url": "https://www.youtube.com/watch?v=UeLrC_g9bJM",
+      "duration": "1:04:26",
+      "thumbnail": "https://i.ytimg.com/vi/UeLrC_g9bJM/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "B6IEKSHP0BU",
+      "title": "Leading teams in an agentic world",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T22:10:07Z",
+      "url": "https://www.youtube.com/watch?v=B6IEKSHP0BU",
+      "duration": "39:57",
+      "thumbnail": "https://i.ytimg.com/vi/B6IEKSHP0BU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "I87Rq3zsNGM",
+      "title": "Building AI with the business at Marsh",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T22:08:42Z",
+      "url": "https://www.youtube.com/watch?v=I87Rq3zsNGM",
+      "duration": "20:05",
+      "thumbnail": "https://i.ytimg.com/vi/I87Rq3zsNGM/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "r4due0W5JTk",
+      "title": "The new partnership: How executives and developers build together in the AI era",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T22:08:03Z",
+      "url": "https://www.youtube.com/watch?v=r4due0W5JTk",
+      "duration": "30:35",
+      "thumbnail": "https://i.ytimg.com/vi/r4due0W5JTk/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "td_GIZJhJvE",
+      "title": "Spending smarter on AI transformation with monday.com",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T22:02:29Z",
+      "url": "https://www.youtube.com/watch?v=td_GIZJhJvE",
+      "duration": "19:40",
+      "thumbnail": "https://i.ytimg.com/vi/td_GIZJhJvE/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "4MRN9QcP29k",
+      "title": "The economics of AI at scale",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T21:06:26Z",
+      "url": "https://www.youtube.com/watch?v=4MRN9QcP29k",
+      "duration": "35:59",
+      "thumbnail": "https://i.ytimg.com/vi/4MRN9QcP29k/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "62I7VJHCzkU",
+      "title": "A conversation with CEO Matt Garman",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T21:04:26Z",
+      "url": "https://www.youtube.com/watch?v=62I7VJHCzkU",
+      "duration": "41:24",
+      "thumbnail": "https://i.ytimg.com/vi/62I7VJHCzkU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "_Cf-hxCfukk",
+      "title": "Security in the Age of AI: Protecting the Enterprise at Scale",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T21:04:01Z",
+      "url": "https://www.youtube.com/watch?v=_Cf-hxCfukk",
+      "duration": "30:06",
+      "thumbnail": "https://i.ytimg.com/vi/_Cf-hxCfukk/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "NZVw6QjEMjQ",
+      "title": "From experimentation to production: How AI is reshaping how Amazon operates",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T21:02:09Z",
+      "url": "https://www.youtube.com/watch?v=NZVw6QjEMjQ",
+      "duration": "30:06",
+      "thumbnail": "https://i.ytimg.com/vi/NZVw6QjEMjQ/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "YeXyOw4F9h0",
+      "title": "A conversation with Amazon board members Jamie Gorelick and Edith Cooper",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T21:00:13Z",
+      "url": "https://www.youtube.com/watch?v=YeXyOw4F9h0",
+      "duration": "32:04",
+      "thumbnail": "https://i.ytimg.com/vi/YeXyOw4F9h0/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "TNp5pDnoymY",
+      "title": "AWS Quick - Take Back Your Time - Sales - Catch me up | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T20:48:49Z",
+      "url": "https://www.youtube.com/watch?v=TNp5pDnoymY",
+      "duration": "0:24",
+      "thumbnail": "https://i.ytimg.com/vi/TNp5pDnoymY/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "SkLbsorZ5O8",
+      "title": "AWS Quick - Take Back Your Time - Sales - Prep me on push back | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T20:48:46Z",
+      "url": "https://www.youtube.com/watch?v=SkLbsorZ5O8",
+      "duration": "0:27",
+      "thumbnail": "https://i.ytimg.com/vi/SkLbsorZ5O8/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "RU6nr8zN7_g",
+      "title": "AWS Quick - Take Back Your Time - Sales - Build my pipeline dashboard | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T20:48:41Z",
+      "url": "https://www.youtube.com/watch?v=RU6nr8zN7_g",
+      "duration": "0:22",
+      "thumbnail": "https://i.ytimg.com/vi/RU6nr8zN7_g/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "demo",
+      "trustTier": "official"
+    },
+    {
+      "id": "USfr7FeJCVA",
+      "title": "AWS Quick - Take Back Your Time - Sales - Day in the life | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T20:48:38Z",
+      "url": "https://www.youtube.com/watch?v=USfr7FeJCVA",
+      "duration": "1:00",
+      "thumbnail": "https://i.ytimg.com/vi/USfr7FeJCVA/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "zMOFFRjNhGQ",
+      "title": "AWS Quick - Take Back Your Time - Sales - Update my CRM | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T20:48:35Z",
+      "url": "https://www.youtube.com/watch?v=zMOFFRjNhGQ",
+      "duration": "0:25",
+      "thumbnail": "https://i.ytimg.com/vi/zMOFFRjNhGQ/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "KHksobk_M2w",
+      "title": "The Old Security Playbook Is Dead",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T19:00:04Z",
+      "url": "https://www.youtube.com/watch?v=KHksobk_M2w",
+      "duration": "1:00:56",
+      "thumbnail": "https://i.ytimg.com/vi/KHksobk_M2w/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "f3xWGyQHEXI",
+      "title": "A leader's guide to security at the speed of AI, powered by Mythos",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:25:32Z",
+      "url": "https://www.youtube.com/watch?v=f3xWGyQHEXI",
+      "duration": "1:03:26",
+      "thumbnail": "https://i.ytimg.com/vi/f3xWGyQHEXI/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "pwjMYM5upi0",
+      "title": "A leader's guide to what separates AI leaders from the rest",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:24:07Z",
+      "url": "https://www.youtube.com/watch?v=pwjMYM5upi0",
+      "duration": "45:18",
+      "thumbnail": "https://i.ytimg.com/vi/pwjMYM5upi0/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "3I7j06UkYzs",
+      "title": "A leader's guide to moving from AI investment gridlock to acceleration",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:21:50Z",
+      "url": "https://www.youtube.com/watch?v=3I7j06UkYzs",
+      "duration": "54:37",
+      "thumbnail": "https://i.ytimg.com/vi/3I7j06UkYzs/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "77Gb3Y0-Yiw",
+      "title": "A leader's guide to what your board must know about AI (and shouldn't)",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:21:34Z",
+      "url": "https://www.youtube.com/watch?v=77Gb3Y0-Yiw",
+      "duration": "47:44",
+      "thumbnail": "https://i.ytimg.com/vi/77Gb3Y0-Yiw/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "nNJP2Xbmnqo",
+      "title": "The rules for AI are being written right now and nobody’s watching",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:19:46Z",
+      "url": "https://www.youtube.com/watch?v=nNJP2Xbmnqo",
+      "duration": "59:54",
+      "thumbnail": "https://i.ytimg.com/vi/nNJP2Xbmnqo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "ukazgTsiU10",
+      "title": "A leader's guide to modernizing systems for AI, with AI",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:18:11Z",
+      "url": "https://www.youtube.com/watch?v=ukazgTsiU10",
+      "duration": "57:19",
+      "thumbnail": "https://i.ytimg.com/vi/ukazgTsiU10/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "3MaiYj3tnrE",
+      "title": "A leader's guide to reimagining complex business processes with agents",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:18:03Z",
+      "url": "https://www.youtube.com/watch?v=3MaiYj3tnrE",
+      "duration": "58:38",
+      "thumbnail": "https://i.ytimg.com/vi/3MaiYj3tnrE/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "gbcuV7VQCAE",
+      "title": "A leader's guide to how Amazon built its data foundation for agents",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:15:14Z",
+      "url": "https://www.youtube.com/watch?v=gbcuV7VQCAE",
+      "duration": "58:01",
+      "thumbnail": "https://i.ytimg.com/vi/gbcuV7VQCAE/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "8UCB5ADYHfA",
+      "title": "A leader's guide to scaling AI adoption without losing control",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:14:45Z",
+      "url": "https://www.youtube.com/watch?v=8UCB5ADYHfA",
+      "duration": "43:21",
+      "thumbnail": "https://i.ytimg.com/vi/8UCB5ADYHfA/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "JM60G5MIduU",
+      "title": "A leader's guide to why agentic AI just made your data problem urgent",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:14:15Z",
+      "url": "https://www.youtube.com/watch?v=JM60G5MIduU",
+      "duration": "49:16",
+      "thumbnail": "https://i.ytimg.com/vi/JM60G5MIduU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "TiKUw2N9kbo",
+      "title": "A leader’s guide to master AI-native software development",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:14:01Z",
+      "url": "https://www.youtube.com/watch?v=TiKUw2N9kbo",
+      "duration": "48:03",
+      "thumbnail": "https://i.ytimg.com/vi/TiKUw2N9kbo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "WjUaJthnFHY",
+      "title": "A leader’s guide to governing AI, on behalf of humans",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:12:26Z",
+      "url": "https://www.youtube.com/watch?v=WjUaJthnFHY",
+      "duration": "1:02:14",
+      "thumbnail": "https://i.ytimg.com/vi/WjUaJthnFHY/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "UPohXs7tAN8",
+      "title": "A leader's guide to the AI you haven't seen yet",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:11:51Z",
+      "url": "https://www.youtube.com/watch?v=UPohXs7tAN8",
+      "duration": "1:02:07",
+      "thumbnail": "https://i.ytimg.com/vi/UPohXs7tAN8/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "WLEmg0sGvfo",
+      "title": "A leader's guide to how AI is changing Amazon’s ways of working",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:10:26Z",
+      "url": "https://www.youtube.com/watch?v=WLEmg0sGvfo",
+      "duration": "56:05",
+      "thumbnail": "https://i.ytimg.com/vi/WLEmg0sGvfo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "ypkhZ1fVFAk",
+      "title": "A leader's guide to predicting and proving AI value",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:09:47Z",
+      "url": "https://www.youtube.com/watch?v=ypkhZ1fVFAk",
+      "duration": "52:59",
+      "thumbnail": "https://i.ytimg.com/vi/ypkhZ1fVFAk/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "RK3tz8kU-ps",
+      "title": "A leader's guide to escaping proof-of-concept purgatory",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:08:53Z",
+      "url": "https://www.youtube.com/watch?v=RK3tz8kU-ps",
+      "duration": "40:51",
+      "thumbnail": "https://i.ytimg.com/vi/RK3tz8kU-ps/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "DB3HQlr18UU",
+      "title": "A leader's guide to advanced teams models in an agentic world",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:08:23Z",
+      "url": "https://www.youtube.com/watch?v=DB3HQlr18UU",
+      "duration": "47:11",
+      "thumbnail": "https://i.ytimg.com/vi/DB3HQlr18UU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "OTnIzX7-uxY",
+      "title": "AI can predict your health. Can it change it?",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:08:01Z",
+      "url": "https://www.youtube.com/watch?v=OTnIzX7-uxY",
+      "duration": "1:00:57",
+      "thumbnail": "https://i.ytimg.com/vi/OTnIzX7-uxY/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "BkY8P05n9X8",
+      "title": "How AI is Changing Everything (Computer Systems, Education, Driving, and More)",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:07:09Z",
+      "url": "https://www.youtube.com/watch?v=BkY8P05n9X8",
+      "duration": "54:18",
+      "thumbnail": "https://i.ytimg.com/vi/BkY8P05n9X8/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "uoBgw07Jjd0",
+      "title": "How AI agents are changing the way engineering teams work",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:00:25Z",
+      "url": "https://www.youtube.com/watch?v=uoBgw07Jjd0",
+      "duration": "54:39",
+      "thumbnail": "https://i.ytimg.com/vi/uoBgw07Jjd0/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "oSos9Kw7jFc",
+      "title": "Testing in prod, building in public: An interview with Charity Majors",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T18:00:24Z",
+      "url": "https://www.youtube.com/watch?v=oSos9Kw7jFc",
+      "duration": "57:24",
+      "thumbnail": "https://i.ytimg.com/vi/oSos9Kw7jFc/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "wjgESNYRcsI",
+      "title": "Beyond capability: Designing AI for an era of converged privacy & trust",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:59:45Z",
+      "url": "https://www.youtube.com/watch?v=wjgESNYRcsI",
+      "duration": "1:06:31",
+      "thumbnail": "https://i.ytimg.com/vi/wjgESNYRcsI/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "XZ8_ab_f8VU",
+      "title": "What AI can't automate",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:58:51Z",
+      "url": "https://www.youtube.com/watch?v=XZ8_ab_f8VU",
+      "duration": "1:00:24",
+      "thumbnail": "https://i.ytimg.com/vi/XZ8_ab_f8VU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "5g-LSEoEgBM",
+      "title": "The cost of compute",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:57:42Z",
+      "url": "https://www.youtube.com/watch?v=5g-LSEoEgBM",
+      "duration": "58:01",
+      "thumbnail": "https://i.ytimg.com/vi/5g-LSEoEgBM/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "XTm3SedkcoA",
+      "title": "What makes a model trustworthy?",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:56:30Z",
+      "url": "https://www.youtube.com/watch?v=XTm3SedkcoA",
+      "duration": "54:29",
+      "thumbnail": "https://i.ytimg.com/vi/XTm3SedkcoA/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "lhF-IS7VBqo",
+      "title": "Who's missing from your model?",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:55:32Z",
+      "url": "https://www.youtube.com/watch?v=lhF-IS7VBqo",
+      "duration": "1:00:09",
+      "thumbnail": "https://i.ytimg.com/vi/lhF-IS7VBqo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "2ETEm9mie6M",
+      "title": "Architects of literacy: Building AI tools for the next generation",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:55:26Z",
+      "url": "https://www.youtube.com/watch?v=2ETEm9mie6M",
+      "duration": "57:42",
+      "thumbnail": "https://i.ytimg.com/vi/2ETEm9mie6M/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "u7E9g_RteAI",
+      "title": "Game on: AI’s past, present, and future in video games, a chat with Shawn Layden",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:51:30Z",
+      "url": "https://www.youtube.com/watch?v=u7E9g_RteAI",
+      "duration": "59:32",
+      "thumbnail": "https://i.ytimg.com/vi/u7E9g_RteAI/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "fMirj_rm3hY",
+      "title": "Built for people: Frontline AI with the Now Go Build CTO Fellows",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:51:14Z",
+      "url": "https://www.youtube.com/watch?v=fMirj_rm3hY",
+      "duration": "53:44",
+      "thumbnail": "https://i.ytimg.com/vi/fMirj_rm3hY/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "cUN0RlGofoM",
+      "title": "Who gets to decide the future?",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:50:58Z",
+      "url": "https://www.youtube.com/watch?v=cUN0RlGofoM",
+      "duration": "1:01:00",
+      "thumbnail": "https://i.ytimg.com/vi/cUN0RlGofoM/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "u42GZ5Crcic",
+      "title": "Why do we want robots to be like us?",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:49:09Z",
+      "url": "https://www.youtube.com/watch?v=u42GZ5Crcic",
+      "duration": "49:52",
+      "thumbnail": "https://i.ytimg.com/vi/u42GZ5Crcic/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "hn6oM_b_KD4",
+      "title": "Your new playbook: Operationalizing security in a world of AI",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:47:07Z",
+      "url": "https://www.youtube.com/watch?v=hn6oM_b_KD4",
+      "duration": "55:55",
+      "thumbnail": "https://i.ytimg.com/vi/hn6oM_b_KD4/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "3kY9piJUdWQ",
+      "title": "The Future of Security",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-16T17:46:09Z",
+      "url": "https://www.youtube.com/watch?v=3kY9piJUdWQ",
+      "duration": "59:57",
+      "thumbnail": "https://i.ytimg.com/vi/3kY9piJUdWQ/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "-KmPOfMwCAg",
+      "title": "AWS | Innovating the fan experience at Austin City Limits Music Festival | Amazon Web Services",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-16T17:27:10Z",
+      "url": "https://www.youtube.com/watch?v=-KmPOfMwCAg",
+      "duration": "1:42",
+      "thumbnail": "https://i.ytimg.com/vi/-KmPOfMwCAg/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "Kc8SqI9Xk50",
       "title": "Japan Wrap-up Session",
@@ -1825,668 +2665,6 @@
       "url": "https://www.youtube.com/watch?v=SV49RSCguqw",
       "duration": "22:00",
       "thumbnail": "https://i.ytimg.com/vi/SV49RSCguqw/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "o8wxUpEWGBQ",
-      "title": "How AI-native startups run untrusted agent code on Lambda MicroVMs",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:04:48Z",
-      "url": "https://www.youtube.com/watch?v=o8wxUpEWGBQ",
-      "duration": "19:18",
-      "thumbnail": "https://i.ytimg.com/vi/o8wxUpEWGBQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "5BckAUxSCAk",
-      "title": "Building fast, serverless web apps with AWS Lambda Web Functions",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:04:26Z",
-      "url": "https://www.youtube.com/watch?v=5BckAUxSCAk",
-      "duration": "20:09",
-      "thumbnail": "https://i.ytimg.com/vi/5BckAUxSCAk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "unZ8pKbSZc4",
-      "title": "AWS Certification & Proficiency Path: How to be Proficient in the Age of AI Agents?",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:04:13Z",
-      "url": "https://www.youtube.com/watch?v=unZ8pKbSZc4",
-      "duration": "7:35",
-      "thumbnail": "https://i.ytimg.com/vi/unZ8pKbSZc4/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "cZa3vsxGyNE",
-      "title": "Voice AI on AWS silicon: Cartesia’s AWS Trainium stack",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:02:55Z",
-      "url": "https://www.youtube.com/watch?v=cZa3vsxGyNE",
-      "duration": "18:54",
-      "thumbnail": "https://i.ytimg.com/vi/cZa3vsxGyNE/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "-UJgMVfyKtU",
-      "title": "Manifold Bio scales drug discovery workloads 4x across AWS regions",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:02:32Z",
-      "url": "https://www.youtube.com/watch?v=-UJgMVfyKtU",
-      "duration": "16:34",
-      "thumbnail": "https://i.ytimg.com/vi/-UJgMVfyKtU/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "prkyWoY5Yz8",
-      "title": "How Dharma-AI cut LLM costs 99% with fine-tuned models on AWS",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:02:14Z",
-      "url": "https://www.youtube.com/watch?v=prkyWoY5Yz8",
-      "duration": "20:03",
-      "thumbnail": "https://i.ytimg.com/vi/prkyWoY5Yz8/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "7Q8V35JwpnM",
-      "title": "From $0 to $100M ARR: Scaling real-time voice AI on AWS",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:01:40Z",
-      "url": "https://www.youtube.com/watch?v=7Q8V35JwpnM",
-      "duration": "18:35",
-      "thumbnail": "https://i.ytimg.com/vi/7Q8V35JwpnM/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "NxJb3T5Db5E",
-      "title": "The economics of inference: Where startups are finding efficiency",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:59:16Z",
-      "url": "https://www.youtube.com/watch?v=NxJb3T5Db5E",
-      "duration": "19:23",
-      "thumbnail": "https://i.ytimg.com/vi/NxJb3T5Db5E/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "HxSnkGdArX0",
-      "title": "Cyber defense at the frontier: What we learned building Vega on Amazon S3",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:59:07Z",
-      "url": "https://www.youtube.com/watch?v=HxSnkGdArX0",
-      "duration": "17:14",
-      "thumbnail": "https://i.ytimg.com/vi/HxSnkGdArX0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "8fhZxUV6jpw",
-      "title": "171 agents at scale: How Halter automated internal ops and engineering",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:58:24Z",
-      "url": "https://www.youtube.com/watch?v=8fhZxUV6jpw",
-      "duration": "18:16",
-      "thumbnail": "https://i.ytimg.com/vi/8fhZxUV6jpw/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "n2ZvWaXYtPI",
-      "title": "Training Agility’s Digit robot for manufacturing with Amazon SageMaker",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:58:00Z",
-      "url": "https://www.youtube.com/watch?v=n2ZvWaXYtPI",
-      "duration": "17:23",
-      "thumbnail": "https://i.ytimg.com/vi/n2ZvWaXYtPI/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "pOVsfiD3Yuk",
-      "title": "From AI to enterprise impact: Deploy decision agents on AWS in one day",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:56:44Z",
-      "url": "https://www.youtube.com/watch?v=pOVsfiD3Yuk",
-      "duration": "6:32",
-      "thumbnail": "https://i.ytimg.com/vi/pOVsfiD3Yuk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "14KRxPsVsNA",
-      "title": "From ~10,500 to 1M+ databases a week: how Supabase provisions at scale",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:56:35Z",
-      "url": "https://www.youtube.com/watch?v=14KRxPsVsNA",
-      "duration": "16:53",
-      "thumbnail": "https://i.ytimg.com/vi/14KRxPsVsNA/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "N4Rb9Gw5znw",
-      "title": "The future of Agents with Sierra and AWS",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:53:59Z",
-      "url": "https://www.youtube.com/watch?v=N4Rb9Gw5znw",
-      "duration": "17:40",
-      "thumbnail": "https://i.ytimg.com/vi/N4Rb9Gw5znw/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "-U1RcCrztlM",
-      "title": "Triomics speeds cancer trial matching with Amazon Bedrock",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:53:56Z",
-      "url": "https://www.youtube.com/watch?v=-U1RcCrztlM",
-      "duration": "17:28",
-      "thumbnail": "https://i.ytimg.com/vi/-U1RcCrztlM/mqdefault.jpg",
-      "topics": [
-        "bedrock"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "ahNG6J_8Vwo",
-      "title": "How KOHO governs banking AI agents with Amazon Bedrock AgentCore",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:53:10Z",
-      "url": "https://www.youtube.com/watch?v=ahNG6J_8Vwo",
-      "duration": "17:57",
-      "thumbnail": "https://i.ytimg.com/vi/ahNG6J_8Vwo/mqdefault.jpg",
-      "topics": [
-        "agentcore",
-        "bedrock",
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "OhWpwxKA-oU",
-      "title": "Turning AI deserts into markets — 0 to 30+ countries in 18 months",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:52:57Z",
-      "url": "https://www.youtube.com/watch?v=OhWpwxKA-oU",
-      "duration": "18:39",
-      "thumbnail": "https://i.ytimg.com/vi/OhWpwxKA-oU/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "P2O014ggagQ",
-      "title": "Unlocking inference: How OpenRouter scaled to 10M+ users with AWS",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:52:08Z",
-      "url": "https://www.youtube.com/watch?v=P2O014ggagQ",
-      "duration": "20:11",
-      "thumbnail": "https://i.ytimg.com/vi/P2O014ggagQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "QqHNPT2KfM4",
-      "title": "Building AI products at startup speed",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:51:44Z",
-      "url": "https://www.youtube.com/watch?v=QqHNPT2KfM4",
-      "duration": "20:05",
-      "thumbnail": "https://i.ytimg.com/vi/QqHNPT2KfM4/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "kiQ3jtTG1s0",
-      "title": "Scaling AI agents: How Forlex turned failures into mechanisms",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:50:52Z",
-      "url": "https://www.youtube.com/watch?v=kiQ3jtTG1s0",
-      "duration": "21:34",
-      "thumbnail": "https://i.ytimg.com/vi/kiQ3jtTG1s0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "r3uzO_--C24",
-      "title": "How Clay turns CRM and first-party data into a context graph for GTM AI",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:50:24Z",
-      "url": "https://www.youtube.com/watch?v=r3uzO_--C24",
-      "duration": "16:37",
-      "thumbnail": "https://i.ytimg.com/vi/r3uzO_--C24/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "GwIibYPac7M",
-      "title": "Sequoia + Edelbyte: What VCs really look for in AI-first startups",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:50:01Z",
-      "url": "https://www.youtube.com/watch?v=GwIibYPac7M",
-      "duration": "20:16",
-      "thumbnail": "https://i.ytimg.com/vi/GwIibYPac7M/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "t6WpKEDPlMY",
-      "title": "From MIT Lab to Market: Building Efficient AI for Every Enterprise",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:49:27Z",
-      "url": "https://www.youtube.com/watch?v=t6WpKEDPlMY",
-      "duration": "20:26",
-      "thumbnail": "https://i.ytimg.com/vi/t6WpKEDPlMY/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "Hj4eX9FdjHM",
-      "title": "Architecting video search at trillion scale with Amazon S3 Vectors",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:48:21Z",
-      "url": "https://www.youtube.com/watch?v=Hj4eX9FdjHM",
-      "duration": "17:04",
-      "thumbnail": "https://i.ytimg.com/vi/Hj4eX9FdjHM/mqdefault.jpg",
-      "topics": [
-        "vector-search"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "SMnjsmjGhaE",
-      "title": "Inside Zeta Global's open lakehouse architecture on AWS",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:48:06Z",
-      "url": "https://www.youtube.com/watch?v=SMnjsmjGhaE",
-      "duration": "15:32",
-      "thumbnail": "https://i.ytimg.com/vi/SMnjsmjGhaE/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "K9s1if6nQVU",
-      "title": "How Bayer simplified their genomics pipeline with Amazon S3 Files",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:47:28Z",
-      "url": "https://www.youtube.com/watch?v=K9s1if6nQVU",
-      "duration": "16:58",
-      "thumbnail": "https://i.ytimg.com/vi/K9s1if6nQVU/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "d75diL_IqCk",
-      "title": "Migrating on-premises block storage workloads to Amazon EBS",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:47:20Z",
-      "url": "https://www.youtube.com/watch?v=d75diL_IqCk",
-      "duration": "18:40",
-      "thumbnail": "https://i.ytimg.com/vi/d75diL_IqCk/mqdefault.jpg",
-      "topics": [
-        "rag"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "cmNROlV0SbE",
-      "title": "How to use AI to develop and deploy controls from your internal policies",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:46:39Z",
-      "url": "https://www.youtube.com/watch?v=cmNROlV0SbE",
-      "duration": "18:54",
-      "thumbnail": "https://i.ytimg.com/vi/cmNROlV0SbE/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "C-VjzA46C8M",
-      "title": "Protect EKS and ECS workloads without chasing pod IPs",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:45:38Z",
-      "url": "https://www.youtube.com/watch?v=C-VjzA46C8M",
-      "duration": "19:26",
-      "thumbnail": "https://i.ytimg.com/vi/C-VjzA46C8M/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "L5P4aqs6RLo",
-      "title": "A day in the life of a SPIFFE SVID",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:45:24Z",
-      "url": "https://www.youtube.com/watch?v=L5P4aqs6RLo",
-      "duration": "17:40",
-      "thumbnail": "https://i.ytimg.com/vi/L5P4aqs6RLo/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "6KOSOB-a6gQ",
-      "title": "Agentic AI for Security: How AWS CIRT reduced triage time to minutes",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:45:07Z",
-      "url": "https://www.youtube.com/watch?v=6KOSOB-a6gQ",
-      "duration": "16:28",
-      "thumbnail": "https://i.ytimg.com/vi/6KOSOB-a6gQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "yMUluGzpIt4",
-      "title": "Good fences make good neighbors: a network perimeter approach to data perimeters",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:44:53Z",
-      "url": "https://www.youtube.com/watch?v=yMUluGzpIt4",
-      "duration": "20:07",
-      "thumbnail": "https://i.ytimg.com/vi/yMUluGzpIt4/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "_nhBnN5qakc",
-      "title": "Introducing AWS Assurance: AI-powered continuous monitoring",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:44:07Z",
-      "url": "https://www.youtube.com/watch?v=_nhBnN5qakc",
-      "duration": "20:14",
-      "thumbnail": "https://i.ytimg.com/vi/_nhBnN5qakc/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "Infa_Q-8FnE",
-      "title": "New capabilities for agent identity and reaching beyond AWS",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:43:51Z",
-      "url": "https://www.youtube.com/watch?v=Infa_Q-8FnE",
-      "duration": "21:49",
-      "thumbnail": "https://i.ytimg.com/vi/Infa_Q-8FnE/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "biTAMRhE6MQ",
-      "title": "Enterprise-managed authorization: Reducing OAuth friction with ID-JAG",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:43:07Z",
-      "url": "https://www.youtube.com/watch?v=biTAMRhE6MQ",
-      "duration": "18:34",
-      "thumbnail": "https://i.ytimg.com/vi/biTAMRhE6MQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "tMcPoO7iCRk",
-      "title": "How to improve your security and governance maturity and prove it to your auditor",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:43:07Z",
-      "url": "https://www.youtube.com/watch?v=tMcPoO7iCRk",
-      "duration": "19:10",
-      "thumbnail": "https://i.ytimg.com/vi/tMcPoO7iCRk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "2inrTeAzybM",
-      "title": "EU operational autonomy in action: AWS European Sovereign Cloud",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:42:02Z",
-      "url": "https://www.youtube.com/watch?v=2inrTeAzybM",
-      "duration": "20:06",
-      "thumbnail": "https://i.ytimg.com/vi/2inrTeAzybM/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "wnBgK_tpebk",
-      "title": "Balancing trust and agility: payment cryptography in the cloud with Capital One",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:41:59Z",
-      "url": "https://www.youtube.com/watch?v=wnBgK_tpebk",
-      "duration": "19:48",
-      "thumbnail": "https://i.ytimg.com/vi/wnBgK_tpebk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "8grk-cRNsGE",
-      "title": "Track cross-domain attack vectors with AWS Security Hub extended",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:41:37Z",
-      "url": "https://www.youtube.com/watch?v=8grk-cRNsGE",
-      "duration": "17:48",
-      "thumbnail": "https://i.ytimg.com/vi/8grk-cRNsGE/mqdefault.jpg",
-      "topics": [
-        "vector-search"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "XIRQ3s66iwI",
-      "title": "Multi-cloud security with AWS security services",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:41:10Z",
-      "url": "https://www.youtube.com/watch?v=XIRQ3s66iwI",
-      "duration": "20:01",
-      "thumbnail": "https://i.ytimg.com/vi/XIRQ3s66iwI/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "gEg1AsrFrwo",
-      "title": "Connecting sellers with their AWS Marketplace buyers",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:39:49Z",
-      "url": "https://www.youtube.com/watch?v=gEg1AsrFrwo",
-      "duration": "12:51",
-      "thumbnail": "https://i.ytimg.com/vi/gEg1AsrFrwo/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "n5jB8pLtlQ0",
-      "title": "Co-Sell to Co-Marketing: An AI-powered, end-to-end partner motion.",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:39:16Z",
-      "url": "https://www.youtube.com/watch?v=n5jB8pLtlQ0",
-      "duration": "18:13",
-      "thumbnail": "https://i.ytimg.com/vi/n5jB8pLtlQ0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "-ri0qKPUAiw",
-      "title": "Scale Through Partners: The Partner-Led SMB Growth Engine",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:39:11Z",
-      "url": "https://www.youtube.com/watch?v=-ri0qKPUAiw",
-      "duration": "24:35",
-      "thumbnail": "https://i.ytimg.com/vi/-ri0qKPUAiw/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "1aoGGoqOEWA",
-      "title": "Intelligent Co-Sell in Action",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T12:39:04Z",
-      "url": "https://www.youtube.com/watch?v=1aoGGoqOEWA",
-      "duration": "18:57",
-      "thumbnail": "https://i.ytimg.com/vi/1aoGGoqOEWA/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
@@ -5093,156 +5271,6 @@
       "trustTier": "official"
     },
     {
-      "id": "HiiMb-XEyVc",
-      "title": "Meet Hemesh | UGC/Community Lead",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:03:00Z",
-      "url": "https://www.youtube.com/watch?v=HiiMb-XEyVc",
-      "duration": "0:34",
-      "thumbnail": "https://i.ytimg.com/vi/HiiMb-XEyVc/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "3Lz4Hzzy8Dg",
-      "title": "Meet Vitoria | Channel Distribution Lead",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:02:38Z",
-      "url": "https://www.youtube.com/watch?v=3Lz4Hzzy8Dg",
-      "duration": "0:38",
-      "thumbnail": "https://i.ytimg.com/vi/3Lz4Hzzy8Dg/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "BIeNFiEkwQ0",
-      "title": "Meet Gary | Content Lead",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:02:13Z",
-      "url": "https://www.youtube.com/watch?v=BIeNFiEkwQ0",
-      "duration": "0:37",
-      "thumbnail": "https://i.ytimg.com/vi/BIeNFiEkwQ0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "gIv5JhiX2as",
-      "title": "Meet Conrad | Strategy Lead",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:01:47Z",
-      "url": "https://www.youtube.com/watch?v=gIv5JhiX2as",
-      "duration": "0:35",
-      "thumbnail": "https://i.ytimg.com/vi/gIv5JhiX2as/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "ELVi7GPeizc",
-      "title": "Five Days",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:00:30Z",
-      "url": "https://www.youtube.com/watch?v=ELVi7GPeizc",
-      "duration": "8:33",
-      "thumbnail": "https://i.ytimg.com/vi/ELVi7GPeizc/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "CKnRprPxPFk",
-      "title": "Think Quick | Official Trailer | An AWS original series",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:00:08Z",
-      "url": "https://www.youtube.com/watch?v=CKnRprPxPFk",
-      "duration": "0:40",
-      "thumbnail": "https://i.ytimg.com/vi/CKnRprPxPFk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "_J4XqAbLeGs",
-      "title": "Introducing Amazon EKS Capabilities | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T00:06:20Z",
-      "url": "https://www.youtube.com/watch?v=_J4XqAbLeGs",
-      "duration": "0:35",
-      "thumbnail": "https://i.ytimg.com/vi/_J4XqAbLeGs/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "intro",
-      "trustTier": "official"
-    },
-    {
-      "id": "nQX30d3ETB8",
-      "title": "AWS Transform for Amazon MSK migration | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-19T19:51:23Z",
-      "url": "https://www.youtube.com/watch?v=nQX30d3ETB8",
-      "duration": "7:06",
-      "thumbnail": "https://i.ytimg.com/vi/nQX30d3ETB8/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "UViYCPMAFeo",
-      "title": "Break down your AWS bill by service in Cost Explorer",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-19T17:11:36Z",
-      "url": "https://www.youtube.com/watch?v=UViYCPMAFeo",
-      "duration": "0:53",
-      "thumbnail": "https://i.ytimg.com/vi/UViYCPMAFeo/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "Dc2DUl9KyYI",
-      "title": "AWS Startups: Made in Paris, powered by AWS | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-19T13:24:32Z",
-      "url": "https://www.youtube.com/watch?v=Dc2DUl9KyYI",
-      "duration": "1:52",
-      "thumbnail": "https://i.ytimg.com/vi/Dc2DUl9KyYI/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
       "id": "PS9uqQjVpB0",
       "title": "Strands Decider Standup",
       "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
@@ -5259,36 +5287,6 @@
       "relatedAtlasTopicIds": [
         "agent-loop"
       ]
-    },
-    {
-      "id": "ljYi5STIDbw",
-      "title": "AWS Sustainability Console Overview | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-15T21:52:28Z",
-      "url": "https://www.youtube.com/watch?v=ljYi5STIDbw",
-      "duration": "1:14",
-      "thumbnail": "https://i.ytimg.com/vi/ljYi5STIDbw/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "intro",
-      "trustTier": "official"
-    },
-    {
-      "id": "FZSuJnJPDYA",
-      "title": "How do I troubleshoot CCP user interface errors in Amazon Connect?",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-15T18:00:20Z",
-      "url": "https://www.youtube.com/watch?v=FZSuJnJPDYA",
-      "duration": "4:08",
-      "thumbnail": "https://i.ytimg.com/vi/FZSuJnJPDYA/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
     },
     {
       "id": "j6zR0sPeMko",
