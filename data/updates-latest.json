@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-17T11:54:23.616Z",
+  "generatedAt": "2026-12-18T11:36:25.700Z",
   "updates": [
     {
-      "id": "accelerating-pqc-migration-on-aws",
-      "title": "Accelerating PQC migration on AWS",
-      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
-      "publishedAt": "2026-12-17T01:58:49.000Z",
+      "id": "build-and-refine-dashboards-through-conversation-in-aws-quick",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "publishedAt": "2026-12-17T21:02:54.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore",
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-17T20:05:31.000Z",
       "sourceName": "AWS Security Blog",
       "kind": "blog"
     },
     {
-      "id": "build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-      "publishedAt": "2026-12-16T20:36:31.000Z",
+      "id": "agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "publishedAt": "2026-12-17T18:31:34.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "publishedAt": "2026-12-16T19:53:32.000Z",
+      "id": "how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "publishedAt": "2026-12-17T18:12:48.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "amazon-connect-customer-agentic-cx-oauth",
-      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-      "publishedAt": "2026-12-16T17:13:00.000Z",
+      "id": "amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs",
+      "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     },
     {
-      "id": "trust-in-depth-at-work-let-agents-do-more-on-your-terms",
-      "title": "Trust in Depth at work: Let agents do more, on your terms",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-      "publishedAt": "2026-12-16T16:43:51.000Z",
-      "sourceName": "AWS Machine Learning Blog",
+      "id": "how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models",
+      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "publishedAt": "2026-12-17T17:00:02.000Z",
+      "sourceName": "AWS Security Blog",
       "kind": "blog"
-    },
-    {
-      "id": "aws-healthomics-s3-requester-pays",
-      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
-      "publishedAt": "2026-12-15T22:56:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
     }
   ]
 }
