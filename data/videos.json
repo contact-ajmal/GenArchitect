@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-17T13:16:22.145Z",
+  "generatedAt": "2026-12-18T12:54:05.942Z",
   "videos": [
+    {
+      "id": "PJ4dD5WHQIE",
+      "title": "How do I make sure that a CodeDeploy agent runs on my EC2 instance provisioned by CloudFormation?",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-17T19:00:05Z",
+      "url": "https://www.youtube.com/watch?v=PJ4dD5WHQIE",
+      "duration": "3:52",
+      "thumbnail": "https://i.ytimg.com/vi/PJ4dD5WHQIE/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "tWxWkaEScPU",
+      "title": "Each Amazon Bedrock model has its own quota",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-17T17:30:04Z",
+      "url": "https://www.youtube.com/watch?v=tWxWkaEScPU",
+      "duration": "0:58",
+      "thumbnail": "https://i.ytimg.com/vi/tWxWkaEScPU/mqdefault.jpg",
+      "topics": [
+        "bedrock"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "UzNSMxM5rWU",
+      "title": "What Launched, What Matters, and What’s Next",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-17T15:37:53Z",
+      "url": "https://www.youtube.com/watch?v=UzNSMxM5rWU",
+      "duration": "59:12",
+      "thumbnail": "https://i.ytimg.com/vi/UzNSMxM5rWU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "24kFeWvAZww",
+      "title": "What Launched, What Matters, and What’s Next",
+      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
+      "channelName": "AWS Events",
+      "publishedAt": "2026-12-17T15:18:48Z",
+      "url": "https://www.youtube.com/watch?v=24kFeWvAZww",
+      "duration": "59:12",
+      "thumbnail": "https://i.ytimg.com/vi/24kFeWvAZww/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "gEGvxZcwmZ4",
       "title": "The history of servers, the cloud, and what’s next",
@@ -2642,36 +2702,6 @@
       ]
     },
     {
-      "id": "iw8shJLsy8E",
-      "title": "Lab Maker: From Prompt to Personalized Lab in Minutes",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:04:51Z",
-      "url": "https://www.youtube.com/watch?v=iw8shJLsy8E",
-      "duration": "8:04",
-      "thumbnail": "https://i.ytimg.com/vi/iw8shJLsy8E/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "SV49RSCguqw",
-      "title": "Everything your web app needs in one place — AWS Amplify",
-      "channelId": "UCdoadna9HFHsxXWhafhNvKw",
-      "channelName": "AWS Events",
-      "publishedAt": "2026-12-14T13:04:50Z",
-      "url": "https://www.youtube.com/watch?v=SV49RSCguqw",
-      "duration": "22:00",
-      "thumbnail": "https://i.ytimg.com/vi/SV49RSCguqw/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
       "id": "UexsaUJzmjg",
       "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
       "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
@@ -5234,36 +5264,6 @@
       "url": "https://www.youtube.com/watch?v=qbZ0ocNrqV0",
       "duration": "2:38",
       "thumbnail": "https://i.ytimg.com/vi/qbZ0ocNrqV0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "TyFbwdWimTQ",
-      "title": "AWS Elastic Beanstalk Explainer Video | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:55:01Z",
-      "url": "https://www.youtube.com/watch?v=TyFbwdWimTQ",
-      "duration": "2:03",
-      "thumbnail": "https://i.ytimg.com/vi/TyFbwdWimTQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "72Ulq2jDn5g",
-      "title": "Meet Nick | Research Analyst",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-20T15:03:22Z",
-      "url": "https://www.youtube.com/watch?v=72Ulq2jDn5g",
-      "duration": "0:31",
-      "thumbnail": "https://i.ytimg.com/vi/72Ulq2jDn5g/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
