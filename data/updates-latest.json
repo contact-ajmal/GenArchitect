@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:59:06.235Z",
+  "generatedAt": "2026-12-20T11:08:13.396Z",
   "updates": [
     {
       "id": "how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment",
@@ -34,17 +34,17 @@
       "kind": "blog"
     },
     {
-      "id": "sagemaker-ai-performance-targets",
-      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+      "id": "bedrock-claude-opus-5-5-seoul",
+      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     },
     {
-      "id": "bedrock-claude-opus-5-5-seoul",
-      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+      "id": "sagemaker-ai-performance-targets",
+      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
