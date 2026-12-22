@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-21T13:30:48.043Z",
+  "generatedAt": "2026-12-22T12:57:32.678Z",
   "updates": [
     {
-      "id": "how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment",
-      "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
-      "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
-      "publishedAt": "2026-12-19T00:58:28.000Z",
-      "sourceName": "AWS Security Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "introducing-glm-5-4-on-amazon-bedrock",
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "id": "calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentco",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "publishedAt": "2026-12-21T21:20:55.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
-      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-      "publishedAt": "2026-12-18T18:44:55.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
-      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-18T18:17:12.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "sagemaker-ai-performance-targets",
-      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "id": "claude-sonnet-opus-5-6-govcloud",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "publishedAt": "2026-12-21T20:25:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
     },
     {
-      "id": "bedrock-claude-opus-5-5-seoul",
-      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "id": "amazon-connect-customer-50-new-voices",
+      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+      "publishedAt": "2026-12-21T20:13:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
+    },
+    {
+      "id": "introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "publishedAt": "2026-12-21T19:58:28.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-21T19:48:44.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "publishedAt": "2026-12-21T19:01:49.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
     }
   ]
 }
