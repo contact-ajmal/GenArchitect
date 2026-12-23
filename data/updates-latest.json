@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-22T12:57:32.678Z",
+  "generatedAt": "2026-12-23T12:40:20.366Z",
   "updates": [
     {
-      "id": "calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentco",
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "publishedAt": "2026-12-21T21:20:55.000Z",
+      "id": "zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-ama",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "publishedAt": "2026-12-22T23:26:22.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "claude-sonnet-opus-5-6-govcloud",
-      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-      "publishedAt": "2026-12-21T20:25:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "amazon-connect-customer-50-new-voices",
-      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-      "publishedAt": "2026-12-21T20:13:00.000Z",
-      "sourceName": "What's New with AWS",
-      "kind": "announcement"
-    },
-    {
-      "id": "introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "publishedAt": "2026-12-21T19:58:28.000Z",
+      "id": "from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedr",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "publishedAt": "2026-12-22T23:03:22.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-21T19:48:44.000Z",
+      "id": "build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "publishedAt": "2026-12-22T22:45:37.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-      "publishedAt": "2026-12-21T19:01:49.000Z",
+      "id": "author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-22T21:40:14.000Z",
       "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore",
+      "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-22T21:07:23.000Z",
+      "sourceName": "AWS Architecture Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "inside-the-new-architecture-behind-aws-continuum-for-penetration-testing",
+      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+      "publishedAt": "2026-12-22T21:01:44.000Z",
+      "sourceName": "AWS Security Blog",
       "kind": "blog"
     }
   ]
