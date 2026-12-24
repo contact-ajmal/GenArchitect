@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-23T12:40:20.366Z",
+  "generatedAt": "2026-12-24T12:46:38.245Z",
   "updates": [
     {
-      "id": "zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-ama",
-      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "publishedAt": "2026-12-22T23:26:22.000Z",
+      "id": "bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-24T01:38:04.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedr",
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-      "publishedAt": "2026-12-22T23:03:22.000Z",
+      "id": "how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "publishedAt": "2026-12-23T23:54:25.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
-      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-      "publishedAt": "2026-12-22T22:45:37.000Z",
+      "id": "announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with",
+      "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
+      "url": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+      "publishedAt": "2026-12-23T23:02:13.000Z",
+      "sourceName": "AWS Big Data Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "publishedAt": "2026-12-23T21:52:19.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     },
     {
-      "id": "author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
-      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-22T21:40:14.000Z",
+      "id": "announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with",
+      "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+      "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
+      "publishedAt": "2026-12-23T16:30:13.000Z",
+      "sourceName": "AWS Big Data Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
       "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore",
-      "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-22T21:07:23.000Z",
-      "sourceName": "AWS Architecture Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "inside-the-new-architecture-behind-aws-continuum-for-penetration-testing",
-      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
-      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
-      "publishedAt": "2026-12-22T21:01:44.000Z",
-      "sourceName": "AWS Security Blog",
       "kind": "blog"
     }
   ]
