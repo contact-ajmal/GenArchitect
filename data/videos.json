@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-24T13:59:00.488Z",
+  "generatedAt": "2026-12-25T13:56:41.743Z",
   "videos": [
+    {
+      "id": "DKeg7wfrgAQ",
+      "title": "How to Organize Projects in AWS",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-24T20:30:13Z",
+      "url": "https://www.youtube.com/watch?v=DKeg7wfrgAQ",
+      "duration": "18:26",
+      "thumbnail": "https://i.ytimg.com/vi/DKeg7wfrgAQ/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "demo",
+      "trustTier": "official"
+    },
     {
       "id": "6Ke87BKaNrQ",
       "title": "AWS: AI Answered — Are we thinking too small about AI agents? | Amazon Web Services",
@@ -7924,22 +7939,6 @@
       "relatedAtlasTopicIds": [
         "mcp-tools"
       ]
-    },
-    {
-      "id": "rVxLP-ZRY0g",
-      "title": "Run Java / Spring AI Agents on AgentCore",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-10-09T15:44:49Z",
-      "url": "https://www.youtube.com/watch?v=rVxLP-ZRY0g",
-      "duration": "3:00",
-      "thumbnail": "https://i.ytimg.com/vi/rVxLP-ZRY0g/mqdefault.jpg",
-      "topics": [
-        "agentcore",
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
     },
     {
       "id": "EgFIzY3posM",
