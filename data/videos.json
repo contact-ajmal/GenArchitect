@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-28T16:49:39.406Z",
+  "generatedAt": "2026-12-29T15:07:18.654Z",
   "videos": [
+    {
+      "id": "NO2Unkluv0U",
+      "title": "Is Your Capacity Bill Fur Real? | Cloud Report at re:Invent",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-28T16:58:11Z",
+      "url": "https://www.youtube.com/watch?v=NO2Unkluv0U",
+      "duration": "13:04",
+      "thumbnail": "https://i.ytimg.com/vi/NO2Unkluv0U/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "rT0KxvuaaA4",
+      "title": "Shedding (Tokens) for the Wedding | Cloud Report at re:Invent",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-28T16:57:54Z",
+      "url": "https://www.youtube.com/watch?v=rT0KxvuaaA4",
+      "duration": "13:09",
+      "thumbnail": "https://i.ytimg.com/vi/rT0KxvuaaA4/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "DKeg7wfrgAQ",
       "title": "How to Organize Projects in AWS",
@@ -5231,36 +5261,6 @@
       "url": "https://www.youtube.com/watch?v=RzNGmngS1C4",
       "duration": "1:30",
       "thumbnail": "https://i.ytimg.com/vi/RzNGmngS1C4/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "PxNITAt23l8",
-      "title": "Meet Nick | Research Analyst",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T03:59:49Z",
-      "url": "https://www.youtube.com/watch?v=PxNITAt23l8",
-      "duration": "0:31",
-      "thumbnail": "https://i.ytimg.com/vi/PxNITAt23l8/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "S9iFT6Sid5g",
-      "title": "Meet Hemesh | UGC/Community Lead",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T03:59:44Z",
-      "url": "https://www.youtube.com/watch?v=S9iFT6Sid5g",
-      "duration": "0:34",
-      "thumbnail": "https://i.ytimg.com/vi/S9iFT6Sid5g/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
