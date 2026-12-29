@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-28T14:49:37.718Z",
+  "generatedAt": "2026-12-29T13:57:06.095Z",
   "updates": [
+    {
+      "id": "how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedroc",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-28T18:05:17.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "publishedAt": "2026-12-28T17:08:11.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "publishedAt": "2026-12-28T16:30:45.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "aws-quick-flows-govcloud-west",
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "sourceName": "What's New with AWS",
+      "kind": "announcement"
+    },
     {
       "id": "bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
       "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
@@ -14,38 +46,6 @@
       "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
       "publishedAt": "2026-12-23T23:54:25.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with",
-      "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
-      "url": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
-      "publishedAt": "2026-12-23T23:02:13.000Z",
-      "sourceName": "AWS Big Data Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-      "publishedAt": "2026-12-23T21:52:19.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with",
-      "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
-      "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
-      "publishedAt": "2026-12-23T16:30:13.000Z",
-      "sourceName": "AWS Big Data Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-      "publishedAt": "2026-12-23T16:21:50.000Z",
       "sourceName": "AWS Machine Learning Blog",
       "kind": "blog"
     }
