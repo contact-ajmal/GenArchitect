@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-29T13:57:06.095Z",
+  "generatedAt": "2026-12-30T13:08:50.083Z",
   "updates": [
+    {
+      "id": "reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "publishedAt": "2026-12-29T16:52:04.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
+    {
+      "id": "no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-29T16:50:05.000Z",
+      "sourceName": "AWS Machine Learning Blog",
+      "kind": "blog"
+    },
     {
       "id": "how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedroc",
       "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
@@ -32,22 +48,6 @@
       "publishedAt": "2026-12-28T15:00:00.000Z",
       "sourceName": "What's New with AWS",
       "kind": "announcement"
-    },
-    {
-      "id": "bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-24T01:38:04.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
-    },
-    {
-      "id": "how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
-      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-      "publishedAt": "2026-12-23T23:54:25.000Z",
-      "sourceName": "AWS Machine Learning Blog",
-      "kind": "blog"
     }
   ]
 }
