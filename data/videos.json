@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-29T15:07:18.654Z",
+  "generatedAt": "2026-12-30T14:27:20.811Z",
   "videos": [
+    {
+      "id": "4a6UW8PkemA",
+      "title": "Is Your Arena Suffering From Buffering? | Cloud Report at re:Invent",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-30T04:15:10Z",
+      "url": "https://www.youtube.com/watch?v=4a6UW8PkemA",
+      "duration": "10:13",
+      "thumbnail": "https://i.ytimg.com/vi/4a6UW8PkemA/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "2R0HK3J8E_Y",
+      "title": "Ship Code at Light Speed in VR | In The Field at re:Invent",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-30T04:14:37Z",
+      "url": "https://www.youtube.com/watch?v=2R0HK3J8E_Y",
+      "duration": "4:56",
+      "thumbnail": "https://i.ytimg.com/vi/2R0HK3J8E_Y/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "ejFyUYX3BZo",
+      "title": "How do I troubleshoot API Gateway HTTP invoke errors?",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-29T19:00:14Z",
+      "url": "https://www.youtube.com/watch?v=ejFyUYX3BZo",
+      "duration": "4:08",
+      "thumbnail": "https://i.ytimg.com/vi/ejFyUYX3BZo/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official",
+      "relatedAtlasTopicIds": [
+        "gateway-targets"
+      ]
+    },
     {
       "id": "NO2Unkluv0U",
       "title": "Is Your Capacity Bill Fur Real? | Cloud Report at re:Invent",
@@ -5216,51 +5264,6 @@
       "url": "https://www.youtube.com/watch?v=S8G-S5vxJeg",
       "duration": "3:49",
       "thumbnail": "https://i.ytimg.com/vi/S8G-S5vxJeg/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "-X9CV9z2ty4",
-      "title": "Neovance: A missed dose can mean a missed life | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T15:23:17Z",
-      "url": "https://www.youtube.com/watch?v=-X9CV9z2ty4",
-      "duration": "2:46",
-      "thumbnail": "https://i.ytimg.com/vi/-X9CV9z2ty4/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "W1cZAJQW6Z0",
-      "title": "NatWest: One Call. One Conversation. No Transfers | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T15:23:07Z",
-      "url": "https://www.youtube.com/watch?v=W1cZAJQW6Z0",
-      "duration": "3:16",
-      "thumbnail": "https://i.ytimg.com/vi/W1cZAJQW6Z0/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "RzNGmngS1C4",
-      "title": "Moments that Matter: Reimagining Customer Experience | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T15:22:54Z",
-      "url": "https://www.youtube.com/watch?v=RzNGmngS1C4",
-      "duration": "1:30",
-      "thumbnail": "https://i.ytimg.com/vi/RzNGmngS1C4/mqdefault.jpg",
       "topics": [
         "genai-general"
       ],
