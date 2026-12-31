@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-30T14:27:20.811Z",
+  "generatedAt": "2026-12-31T14:39:02.228Z",
   "videos": [
+    {
+      "id": "1UFODOjBX1I",
+      "title": "How Agentic Data Will Get You to Your Destination | Cloud Report at re:Invent",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-31T05:26:51Z",
+      "url": "https://www.youtube.com/watch?v=1UFODOjBX1I",
+      "duration": "14:50",
+      "thumbnail": "https://i.ytimg.com/vi/1UFODOjBX1I/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "RmMM8GSyofI",
+      "title": "Itʼs a Bird, itʼs a Plane... it's your Package! | In The Field at re:Invent",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-30T21:53:50Z",
+      "url": "https://www.youtube.com/watch?v=RmMM8GSyofI",
+      "duration": "8:09",
+      "thumbnail": "https://i.ytimg.com/vi/RmMM8GSyofI/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "wzgaqOnl3z8",
+      "title": "When You Wish Upon A Cloud | In The Field at re:Invent",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2026-12-30T21:53:34Z",
+      "url": "https://www.youtube.com/watch?v=wzgaqOnl3z8",
+      "duration": "8:29",
+      "thumbnail": "https://i.ytimg.com/vi/wzgaqOnl3z8/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "KMcD_Ij622w",
+      "title": "Solving Context Management in Agents",
+      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
+      "channelName": "AWS Developers",
+      "publishedAt": "2026-12-30T21:30:10Z",
+      "url": "https://www.youtube.com/watch?v=KMcD_Ij622w",
+      "duration": "5:40",
+      "thumbnail": "https://i.ytimg.com/vi/KMcD_Ij622w/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
     {
       "id": "4a6UW8PkemA",
       "title": "Is Your Arena Suffering From Buffering? | Cloud Report at re:Invent",
@@ -5226,51 +5286,6 @@
       "trustTier": "official"
     },
     {
-      "id": "SK0mpVyAoWc",
-      "title": "In The Field: Want to create a stat for the NFL? | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T20:30:34Z",
-      "url": "https://www.youtube.com/watch?v=SK0mpVyAoWc",
-      "duration": "9:06",
-      "thumbnail": "https://i.ytimg.com/vi/SK0mpVyAoWc/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "kTzhZq7di4g",
-      "title": "Cloud Report: AWS Graviton-Powered Token Race | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T20:29:09Z",
-      "url": "https://www.youtube.com/watch?v=kTzhZq7di4g",
-      "duration": "6:29",
-      "thumbnail": "https://i.ytimg.com/vi/kTzhZq7di4g/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "S8G-S5vxJeg",
-      "title": "The NBA's move to AWS: How the NBA migrated to AWS in time for tip-off | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T15:48:23Z",
-      "url": "https://www.youtube.com/watch?v=S8G-S5vxJeg",
-      "duration": "3:49",
-      "thumbnail": "https://i.ytimg.com/vi/S8G-S5vxJeg/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
       "id": "Wiun7ZGu-Ks",
       "title": "What are MCP Apps? Building Apps that Run on Claude & ChatGPT",
       "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
@@ -7923,24 +7938,6 @@
       "trustTier": "official",
       "relatedAtlasTopicIds": [
         "agent-loop"
-      ]
-    },
-    {
-      "id": "dKJ8v4wpYxk",
-      "title": "AWS MCP Servers Tutorial: How Game Developers Can Use Amazon Q with Blender, Unity & Perforce",
-      "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "channelName": "AWS Developers",
-      "publishedAt": "2025-10-09T16:05:17Z",
-      "url": "https://www.youtube.com/watch?v=dKJ8v4wpYxk",
-      "duration": "27:51",
-      "thumbnail": "https://i.ytimg.com/vi/dKJ8v4wpYxk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "demo",
-      "trustTier": "official",
-      "relatedAtlasTopicIds": [
-        "mcp-tools"
       ]
     },
     {
