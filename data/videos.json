@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-31T14:39:02.228Z",
+  "generatedAt": "2027-01-01T15:02:45.372Z",
   "videos": [
+    {
+      "id": "pI87TqoEZng",
+      "title": "Meet Rad the Robot | GenerAIly Speaking",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2027-01-01T05:42:26Z",
+      "url": "https://www.youtube.com/watch?v=pI87TqoEZng",
+      "duration": "10:52",
+      "thumbnail": "https://i.ytimg.com/vi/pI87TqoEZng/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "Kn3ngqw96ZM",
+      "title": "Beyond Agentic Reasoning with Calibrated Decisions | GenerAIly Speaking",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2027-01-01T05:41:34Z",
+      "url": "https://www.youtube.com/watch?v=Kn3ngqw96ZM",
+      "duration": "9:58",
+      "thumbnail": "https://i.ytimg.com/vi/Kn3ngqw96ZM/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "dYyXG0bpDFU",
+      "title": "Level up before you graduate | Cloud Report",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2027-01-01T02:34:10Z",
+      "url": "https://www.youtube.com/watch?v=dYyXG0bpDFU",
+      "duration": "9:21",
+      "thumbnail": "https://i.ytimg.com/vi/dYyXG0bpDFU/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "official"
+    },
+    {
+      "id": "Ke0r_qz_9-0",
+      "title": "Building an AI Agent to Measure a Fake Livestream | GameDay Rapid Rewind",
+      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
+      "channelName": "Amazon Web Services",
+      "publishedAt": "2027-01-01T02:30:22Z",
+      "url": "https://www.youtube.com/watch?v=Ke0r_qz_9-0",
+      "duration": "22:06",
+      "thumbnail": "https://i.ytimg.com/vi/Ke0r_qz_9-0/mqdefault.jpg",
+      "topics": [
+        "genai-general"
+      ],
+      "level": "demo",
+      "trustTier": "official"
+    },
     {
       "id": "1UFODOjBX1I",
       "title": "How Agentic Data Will Get You to Your Destination | Cloud Report at re:Invent",
@@ -5211,21 +5271,6 @@
       "trustTier": "official"
     },
     {
-      "id": "1cDvaWDwD00",
-      "title": "AI and the Holy Organ: Inside Neurosurgery at Johns Hopkins | Amazon Web Services",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-22T20:26:06Z",
-      "url": "https://www.youtube.com/watch?v=1cDvaWDwD00",
-      "duration": "25:49",
-      "thumbnail": "https://i.ytimg.com/vi/1cDvaWDwD00/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
       "id": "-0wzIlNQN1I",
       "title": "What is a REST API? (Build One in 5 Minutes)",
       "channelId": "UCT-nPlVzJI-ccQXlxjSvJmw",
@@ -5238,51 +5283,6 @@
         "genai-general"
       ],
       "level": "demo",
-      "trustTier": "official"
-    },
-    {
-      "id": "o0rASDZgwXk",
-      "title": "How can I set up cross-account replication across my Amazon S3 buckets with Object Lock?",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-22T18:00:16Z",
-      "url": "https://www.youtube.com/watch?v=o0rASDZgwXk",
-      "duration": "11:49",
-      "thumbnail": "https://i.ytimg.com/vi/o0rASDZgwXk/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "_NdSXK9rDiQ",
-      "title": "So an AI walks into your poker game... hear us out",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-22T07:10:32Z",
-      "url": "https://www.youtube.com/watch?v=_NdSXK9rDiQ",
-      "duration": "59:23",
-      "thumbnail": "https://i.ytimg.com/vi/_NdSXK9rDiQ/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
-      "trustTier": "official"
-    },
-    {
-      "id": "0MEVT3Dyel8",
-      "title": "Manifold AI: Getting Therapies to Patients Faster | AWS Startups",
-      "channelId": "UCd6MoB9NC6uYN2grvUNT-Zg",
-      "channelName": "Amazon Web Services",
-      "publishedAt": "2026-10-21T21:33:47Z",
-      "url": "https://www.youtube.com/watch?v=0MEVT3Dyel8",
-      "duration": "2:22",
-      "thumbnail": "https://i.ytimg.com/vi/0MEVT3Dyel8/mqdefault.jpg",
-      "topics": [
-        "genai-general"
-      ],
-      "level": "talk",
       "trustTier": "official"
     },
     {
