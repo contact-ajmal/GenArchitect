@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2027-01-01T15:02:45.372Z",
+  "generatedAt": "2027-01-02T13:49:53.228Z",
   "videos": [
+    {
+      "id": "Ke8eJ1CjAiI",
+      "title": "Where to Put Guardrails in an Agent Loop",
+      "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+      "channelName": "AI Engineer",
+      "publishedAt": "2027-01-02T03:00:37Z",
+      "url": "https://www.youtube.com/watch?v=Ke8eJ1CjAiI",
+      "duration": "0:45",
+      "thumbnail": "https://i.ytimg.com/vi/Ke8eJ1CjAiI/mqdefault.jpg",
+      "topics": [
+        "guardrails",
+        "genai-general"
+      ],
+      "level": "talk",
+      "trustTier": "community",
+      "relatedPatternIds": [
+        "guardrailed_secure_rag"
+      ],
+      "relatedAtlasTopicIds": [
+        "agent-loop"
+      ]
+    },
     {
       "id": "pI87TqoEZng",
       "title": "Meet Rad the Robot | GenerAIly Speaking",
